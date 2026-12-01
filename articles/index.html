@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../assets/css/base.css?v=20261124m">
   <link rel="stylesheet" href="../assets/css/layout.css?v=20261201a">
   <link rel="stylesheet" href="../assets/css/components.css?v=20261124m">
-  <link rel="stylesheet" href="../assets/css/pages/blog.css?v=20261127d">
+  <link rel="stylesheet" href="../assets/css/pages/blog.css?v=20261201a">
 </head>
 <body class="blog-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -98,6 +98,11 @@
         <h1 class="blog__title">Insights on eForms, approval workflows, and AI knowledge management</h1>
       </header>
 
+      <nav class="blog-tabs" aria-label="Article categories">
+        <a class="blog-tabs__link" href="#events">Events</a>
+        <a class="blog-tabs__link" href="#products">Products</a>
+      </nav>
+
       <section aria-labelledby="latest-h">
         <h2 class="blog__label" id="latest-h">Latest article</h2>
         <article class="feature">
@@ -111,8 +116,8 @@
         </article>
       </section>
 
-      <section aria-labelledby="more-h">
-        <h2 class="blog__label" id="more-h">More articles</h2>
+      <section class="blog-section" id="events" aria-labelledby="events-h">
+        <h2 class="blog__label" id="events-h">Events</h2>
         <div class="blog-grid">
           <article class="blog-card">
             <img class="blog-card__img" src="../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462" loading="lazy">
@@ -132,6 +137,12 @@
             <p class="blog-card__excerpt">Our Thailand business mission began with a visit to Forth Corporation, as part of the 2026 Taiwan-Thailand AI Digital Solutions Partnership.</p>
             <p class="post-meta"><span class="post-tag">Events</span><time datetime="2026-11-16">16 November 2026</time></p>
           </article>
+        </div>
+      </section>
+
+      <section class="blog-section" id="products" aria-labelledby="products-h">
+        <h2 class="blog__label" id="products-h">Products</h2>
+        <div class="blog-grid">
           <article class="blog-card">
             <img class="blog-card__img" src="../assets/img/home/article-approval.webp" alt="" width="1200" height="514" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">Approval Workflow Automation: Why Growing Businesses Need It</a></h3>

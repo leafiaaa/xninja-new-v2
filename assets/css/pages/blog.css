@@ -39,6 +39,10 @@
 .feature:hover .feature__title, .feature:focus-within .feature__title { color: var(--blue); }
 
 /* Article cards, three per row */
+.blog-section { scroll-margin-top: calc(var(--header-h) + 16px); }
+.blog-tabs { display: flex; gap: 12px; margin-top: -16px; }
+.blog-tabs__link { display: inline-flex; align-items: center; height: 42px; padding: 0 22px; border-radius: 999px; border: 1px solid #c9dcf3; background: #fff; font-weight: 600; font-size: 16px; color: var(--navy-ink); transition: background .2s, color .2s, border-color .2s; }
+.blog-tabs__link:hover, .blog-tabs__link:focus-visible { background: var(--blue-600); border-color: var(--blue-600); color: #fff; }
 .blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .blog-card {
   position: relative; display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 22px;
