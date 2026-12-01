@@ -15,12 +15,12 @@ const CONFIG = {
   NOTIFY_EMAIL: 'you@example.com',          // ← where new demo requests are sent (your email)
   SENDER_NAME: 'xNinja AI Workhub',         // name shown as the sender
   REPLY_TO: 'service@hundredplus.com',      // where applicants' replies go
-  TEMPLATE_URL: 'https://leafiaaa.github.io/xninja-new-version2/emails/demo-thankyou-{lang}.html',
+  TEMPLATE_URL: 'https://leafiaaa.github.io/xninja-new-v2/emails/demo-thankyou-{lang}.html',
   SITE_URL: {
-    en: 'https://leafiaaa.github.io/xninja-new-version2/',
-    tw: 'https://leafiaaa.github.io/xninja-new-version2/tw/',
-    th: 'https://leafiaaa.github.io/xninja-new-version2/th/',
-    id: 'https://leafiaaa.github.io/xninja-new-version2/id/'
+    en: 'https://leafiaaa.github.io/xninja-new-v2/',
+    tw: 'https://leafiaaa.github.io/xninja-new-v2/tw/',
+    th: 'https://leafiaaa.github.io/xninja-new-v2/th/',
+    id: 'https://leafiaaa.github.io/xninja-new-v2/id/'
   },
   TBC: { en: 'To be confirmed', tw: '待確認', th: 'รอการยืนยัน', id: 'Akan dikonfirmasi' },
   // One logo (with its own background) for light AND dark mode. It is attached to the email itself (inline),
@@ -29,8 +29,8 @@ const CONFIG = {
   // logo links in the email design that get replaced by the logo above
   LOGO_SLOTS: [
     'https://www.101form.net/en/wp-content/uploads/2026/11/xNinjaAiWorkhub_WithBG.png',
-    'https://leafiaaa.github.io/xninja-new-version2/assets/img/email/xninja-logo@2x.png',
-    'https://leafiaaa.github.io/xninja-new-version2/assets/img/email/xninja-logo-white@2x.png'
+    'https://leafiaaa.github.io/xninja-new-v2/assets/img/email/xninja-logo@2x.png',
+    'https://leafiaaa.github.io/xninja-new-v2/assets/img/email/xninja-logo-white@2x.png'
   ]
 };
 

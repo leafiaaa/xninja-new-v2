@@ -23,8 +23,8 @@ Every page also exists in Traditional Chinese (`/tw/`), Thai (`/th/`) and Bahasa
 The Indonesian pages are generated from the English ones by `tools/i18n/i18n.py` (translations in
 `tools/i18n/id/strings.json`) — edit English, then run `extract id`, translate new strings, `build id` and `tools/seo.py`.
 
-All links between pages are relative, so the site works under `https://<user>.github.io/xninja-new-version2/` and on a custom domain.
-`404.html` uses `/xninja-new-version2/` paths; change them if the site moves to its own domain.
+All links between pages are relative, so the site works under `https://<user>.github.io/xninja-new-v2/` and on a custom domain.
+`404.html` uses `/xninja-new-v2/` paths; change them if the site moves to its own domain.
 
 ## Folder structure
 
