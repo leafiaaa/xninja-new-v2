@@ -53,6 +53,10 @@ assets/
 Each page loads `base.css → layout.css → components.css → its page CSS`.
 To change a brand color, edit the variables at the top of `base.css`.
 
+## Article banners
+
+The event-article banners are editable frames on the Figma **Illustrations** page: `visitsToForthCorporation-banner` and `visitWithAltotechGlobal-banner` (1224×462). Edit them there and export at 2x as WebP to `assets/img/articles/<article>/…-banner.webp`. HTML versions of the same banners are in `tools/banners/`.
+
 ## Still to add
 
 - **Video links**: BPM and KM demo videos (skill pages + Approval Workflow article). The cover images are in place; add the link and they become clickable.
