@@ -70,7 +70,8 @@
 
 /* touch screens: the whole card reacts when tapped */
 @media (hover: none) {
-  .blog-card:active { background: #eef5ff; border-color: var(--blue); transform: scale(.985); }
+  .blog-card { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  .blog-card:active { background: #f3f4f6; border-color: #dfe3ea; transform: scale(.985); }
   .feature:active .feature__img { transform: scale(.985); }
   .feature:active .feature__title { color: var(--blue); }
 }
