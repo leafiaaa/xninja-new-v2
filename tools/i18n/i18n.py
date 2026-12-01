@@ -4,6 +4,8 @@ Builds a translated copy of the English site under /<lang>/ (e.g. /id/).
 
   python3 tools/i18n/i18n.py extract id   # writes tools/i18n/id/strings.json (keeps existing translations)
   python3 tools/i18n/i18n.py build id     # writes id/**/index.html from the English pages + strings.json
+  python3 tools/i18n/i18n.py build tw articles/x/index.html   # only the pages listed (tw/ and th/ were hand-made,
+                                          # so build only new pages there; strings in tools/i18n/tw|th/)
   python3 tools/i18n/i18n.py menus        # after adding a language to LANGS: language menu on every page
   python3 tools/seo.py                    # then refresh canonical/hreflang/sitemap
 
@@ -29,6 +31,8 @@ PAGES = [
     "articles/maximize-eForm-with-xNinja/index.html",
     "articles/maximize-eForm-with-xNinja/how-manufacturers-can-digitize-forms-and-approval-workflows/index.html",
     "articles/restrict-ai-answers-by-user-permissions/index.html",
+    "articles/xninjaworkshop/index.html", "articles/visits-to-forth-corporation/index.html",
+    "articles/visit-with-altotech-global/index.html", "articles/xninja-at-smart-city-expo/index.html",
 ]
 # every language of the site, in menu order: folder prefix, hreflang, menu label, short code on the button
 LANGS = [("", "en", "English", "EN"), ("tw/", "zh-Hant-TW", "繁體中文", "繁中"),
@@ -344,7 +348,7 @@ def set_lang_menu(s, base_path, prefix, page_dir):
     return s
 
 
-def build(lang):
+def build(lang, only=None):
     strings = json.load(open(os.path.join(HERE, lang, "strings.json"), encoding="utf-8"))
     cfg = json.load(open(os.path.join(HERE, lang, "config.json"), encoding="utf-8"))
     prefix = lang + "/"
@@ -358,7 +362,7 @@ def build(lang):
             return k
         return v
 
-    for p in PAGES:
+    for p in (only or PAGES):
         s = strip_seo(open(os.path.join(ROOT, p), encoding="utf-8").read())
         src_dir = os.path.dirname(p)
         dst = prefix + p
@@ -421,7 +425,7 @@ def build(lang):
         print(f"{len(missing)} strings not translated yet (left in English):")
         for k in list(missing)[:40]:
             print("  ", k[:110])
-    print(f"built {len(PAGES)} pages under /{prefix}")
+    print(f"built {len(only or PAGES)} pages under /{prefix}")
 
 
 def menus():
@@ -441,4 +445,4 @@ def menus():
 
 if __name__ == "__main__":
     cmd, *rest = sys.argv[1:]
-    {"extract": lambda: extract(rest[0]), "build": lambda: build(rest[0]), "menus": menus}[cmd]()
+    {"extract": lambda: extract(rest[0]), "build": lambda: build(rest[0], rest[1:] or None), "menus": menus}[cmd]()

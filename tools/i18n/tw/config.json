@@ -1,0 +1,8 @@
+{
+ "images": {
+  "assets/img/home/article-approval.webp": "assets/img/home/article-approval-tw.webp",
+  "assets/img/home/article-eform.webp": "assets/img/home/article-eform-tw.webp",
+  "assets/img/home/article-manufacturers.png": "assets/img/home/article-manufacturers-tw.webp"
+ },
+ "replace": {}
+}

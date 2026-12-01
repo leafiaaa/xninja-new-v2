@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../../assets/css/base.css?v=20261124m">
   <link rel="stylesheet" href="../../assets/css/layout.css?v=20261201a">
   <link rel="stylesheet" href="../../assets/css/components.css?v=20261124m">
-  <link rel="stylesheet" href="../../assets/css/pages/blog.css?v=20261127d">
+  <link rel="stylesheet" href="../../assets/css/pages/blog.css?v=20261201b">
 </head>
 <body class="blog-page">
   <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
@@ -92,46 +92,84 @@
 
   <main id="main">
     <div class="blog">
-      <a class="blog__back" href="../"><span aria-hidden="true">←</span> หน้าแรก</a>
       <header class="blog__head">
         <p class="blog__eyebrow">ข่าวสาร xNinja</p>
         <h1 class="blog__title">ข้อมูลเชิงลึกเรื่อง eForm ขั้นตอนการอนุมัติ และการจัดการความรู้ด้วย AI</h1>
       </header>
 
-      <section aria-labelledby="latest-h">
-        <h2 class="blog__label" id="latest-h">บทความล่าสุด</h2>
+      <section aria-labelledby="popular-h">
+        <h2 class="blog__label" id="popular-h">ยอดนิยม</h2>
         <article class="feature">
-          <img class="feature__img" src="../../assets/img/home/article-restrict-ai.webp" alt="" width="1200" height="514">
+          <img class="feature__img" src="../../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462">
           <div class="feature__body">
-            <h3 class="feature__title"><a class="feature__link" href="restrict-ai-answers-by-user-permissions/">วิธีจำกัดคำตอบของ AI ตามสิทธิ์ของผู้ใช้</a></h3>
-            <p class="feature__excerpt">คู่มือ AI สำหรับการจัดการความรู้: ทำให้ AI ใช้สิทธิ์เดียวกับเอกสาร ตอบจากข้อมูลที่ผู้ใช้มีสิทธิ์เข้าถึงเท่านั้น พร้อมวิธีตั้งกฎการเข้าถึง ตัวอย่าง และข้อผิดพลาดที่พบบ่อย</p>
-            <p class="post-meta"><span class="post-tag">Knowledge Management</span><span class="post-meta__dot" aria-hidden="true"></span><time datetime="2026-11-27">27 พฤศจิกายน 2026</time></p>
+            <h3 class="feature__title"><a class="feature__link" href="xninjaworkshop/">Hundred Plus จัดเวิร์กช็อป “Break Through Digitalization Bottlenecks with xNinja” ที่กรุงเทพฯ</a></h3>
+            <p class="feature__excerpt">การสาธิตสดและเวิร์กช็อปภาคปฏิบัติ 45 นาทีที่ True Digital Park กรุงเทพฯ แสดงให้เห็นว่า xNinja AI Workhub นำ AI มาใช้กับการจัดการกระบวนการทางธุรกิจและการจัดการความรู้ได้อย่างไร</p>
+            <p class="post-meta"><span class="post-tag">กิจกรรม</span><span class="post-meta__dot" aria-hidden="true"></span><time datetime="2026-11-24">24 พฤศจิกายน 2026</time></p>
             <span class="feature__read" aria-hidden="true">อ่านบทความ →</span>
           </div>
         </article>
       </section>
 
-      <section aria-labelledby="more-h">
-        <h2 class="blog__label" id="more-h">บทความอื่น ๆ</h2>
-        <div class="blog-grid">
-          <article class="blog-card">
-            <img class="blog-card__img" src="../../assets/img/home/article-approval.webp" alt="" width="1200" height="514" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">ระบบอนุมัติอัตโนมัติ: ทำไมธุรกิจที่กำลังเติบโตจึงต้องมี</a></h3>
-            <p class="blog-card__excerpt">สิ่งที่ผู้เข้าชมงาน AI Taiwan Future Commerce Expo 2026 บอกเราเกี่ยวกับขั้นตอนการอนุมัติ และวิธีที่ xNinja ช่วยให้ธุรกิจทุกขนาดทำให้ขั้นตอนเหล่านี้เป็นอัตโนมัติ</p>
-            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-06-24">24 มิถุนายน 2026</time></p>
+      <section class="blog-tabs" aria-label="บทความตามหมวดหมู่">
+        <div class="blog-tabs__list" role="tablist" aria-label="หมวดหมู่บทความ">
+          <button class="blog-tabs__tab" type="button" role="tab" id="tab-events" aria-controls="events" aria-selected="true">กิจกรรม</button>
+          <button class="blog-tabs__tab" type="button" role="tab" id="tab-products" aria-controls="products" aria-selected="false" tabindex="-1">ผลิตภัณฑ์</button>
+        </div>
+        <div class="blog-tabs__panel" id="events" role="tabpanel" aria-labelledby="tab-events" tabindex="0">
+          <div class="blog-grid">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="xninjaworkshop/">Hundred Plus จัดเวิร์กช็อป “Break Through Digitalization Bottlenecks with xNinja” ที่กรุงเทพฯ</a></h3>
+            <p class="blog-card__excerpt">การสาธิตสดและเวิร์กช็อปภาคปฏิบัติที่ True Digital Park กรุงเทพฯ แสดงให้เห็นว่า xNinja นำ AI มาใช้กับ BPM และการจัดการความรู้อย่างไร</p>
+            <p class="post-meta"><span class="post-tag">กิจกรรม</span><time datetime="2026-11-24">24 พฤศจิกายน 2026</time></p>
           </article>
-          <article class="blog-card">
-            <img class="blog-card__img" src="../../assets/img/home/article-eform.webp" alt="" width="1200" height="514" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/">เปลี่ยนแบบฟอร์มประจำวันให้เป็นคำตอบทางธุรกิจ: ใช้แบบฟอร์มอิเล็กทรอนิกส์ให้คุ้มค่าที่สุดด้วย xNinja</a></h3>
-            <p class="blog-card__excerpt">แบบฟอร์มอิเล็กทรอนิกส์ที่คุณส่งคือข้อมูลการดำเนินงาน ดูว่าทีมฝ่ายบุคคล ฝ่ายขาย และฝ่ายการเงินเปลี่ยนข้อมูลเหล่านี้ให้เป็นรายงานและคำตอบด้วย xNinja ได้อย่างไร</p>
-            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-07-20">20 กรกฎาคม 2026</time></p>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/xninja-at-smart-city-expo/expo-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="xninja-at-smart-city-expo/">นำเสนอนวัตกรรมในงาน Thailand Smart City Expo 2026</a></h3>
+            <p class="blog-card__excerpt">สามวันที่บูธ #F33 ในศาลาโซลูชัน AI ไต้หวัน พร้อมการสาธิต xNinja สดให้ผู้เยี่ยมชมจากทั่วประเทศไทยและภูมิภาค</p>
+            <p class="post-meta"><span class="post-tag">กิจกรรม</span><time datetime="2026-11-20">20 พฤศจิกายน 2026</time></p>
           </article>
-          <article class="blog-card">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/visit-with-altotech-global/altotech-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="visit-with-altotech-global/">กระชับความสัมพันธ์ทางอุตสาหกรรมกับ AltoTech Global</a></h3>
+            <p class="blog-card__excerpt">วันที่สองของภารกิจธุรกิจในประเทศไทย: การบรรยายสรุป การนำเสนอ และการสร้างเครือข่ายกับ AltoTech Global ที่ Mint Tower Chula กรุงเทพฯ</p>
+            <p class="post-meta"><span class="post-tag">กิจกรรม</span><time datetime="2026-11-17">17 พฤศจิกายน 2026</time></p>
+          </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/visits-to-forth-corporation/forth-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="visits-to-forth-corporation/">Hundred Plus เยี่ยมชม Forth Corporation ที่กรุงเทพฯ เปิดมุมมองใหม่ด้านเทคโนโลยีข้ามพรมแดน</a></h3>
+            <p class="blog-card__excerpt">ภารกิจธุรกิจในประเทศไทยของเราเริ่มต้นด้วยการเยี่ยมชม Forth Corporation ภายใต้โครงการ 2026 Taiwan-Thailand AI Digital Solutions Partnership</p>
+            <p class="post-meta"><span class="post-tag">กิจกรรม</span><time datetime="2026-11-16">16 พฤศจิกายน 2026</time></p>
+          </article>
+          </div>
+        </div>
+        <div class="blog-tabs__panel" id="products" role="tabpanel" aria-labelledby="tab-products" tabindex="0" hidden>
+          <div class="blog-grid">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/home/article-restrict-ai.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="restrict-ai-answers-by-user-permissions/">วิธีจำกัดคำตอบของ AI ตามสิทธิ์ของผู้ใช้</a></h3>
+            <p class="blog-card__excerpt">คู่มือ AI สำหรับการจัดการความรู้: ทำให้ AI ใช้สิทธิ์เดียวกับเอกสาร ตอบจากข้อมูลที่ผู้ใช้มีสิทธิ์เข้าถึงเท่านั้น พร้อมวิธีตั้งกฎการเข้าถึง ตัวอย่าง และข้อผิดพลาดที่พบบ่อย</p>
+            <p class="post-meta"><span class="post-tag">Knowledge Management</span><time datetime="2026-11-27">27 พฤศจิกายน 2026</time></p>
+          </article>
+            <article class="blog-card">
             <img class="blog-card__img" src="../../assets/img/home/article-manufacturers.png" alt="" width="1200" height="514" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/how-manufacturers-can-digitize-forms-and-approval-workflows/">ผู้ผลิตจะเปลี่ยนแบบฟอร์มและขั้นตอนการอนุมัติสู่ดิจิทัลได้อย่างไร?</a></h3>
             <p class="blog-card__excerpt">คู่มือเชิงปฏิบัติสำหรับผู้ผลิต: ควรเริ่มเปลี่ยนแบบฟอร์มใดสู่ดิจิทัลก่อน วิธีออกแบบขั้นตอนการอนุมัติ วิธีนำไปใช้ และสิ่งที่ควรวัดผล</p>
             <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-09-16">16 กันยายน 2026</time></p>
           </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/home/article-eform.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/">เปลี่ยนแบบฟอร์มประจำวันให้เป็นคำตอบทางธุรกิจ: ใช้แบบฟอร์มอิเล็กทรอนิกส์ให้คุ้มค่าที่สุดด้วย xNinja</a></h3>
+            <p class="blog-card__excerpt">แบบฟอร์มอิเล็กทรอนิกส์ที่คุณส่งคือข้อมูลการดำเนินงาน ดูว่าทีมฝ่ายบุคคล ฝ่ายขาย และฝ่ายการเงินเปลี่ยนข้อมูลเหล่านี้ให้เป็นรายงานและคำตอบด้วย xNinja ได้อย่างไร</p>
+            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-07-20">20 กรกฎาคม 2026</time></p>
+          </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/home/article-approval.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">ระบบอนุมัติอัตโนมัติ: ทำไมธุรกิจที่กำลังเติบโตจึงต้องมี</a></h3>
+            <p class="blog-card__excerpt">สิ่งที่ผู้เข้าชมงาน AI Taiwan Future Commerce Expo 2026 บอกเราเกี่ยวกับขั้นตอนการอนุมัติ และวิธีที่ xNinja ช่วยให้ธุรกิจทุกขนาดทำให้ขั้นตอนเหล่านี้เป็นอัตโนมัติ</p>
+            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-06-24">24 มิถุนายน 2026</time></p>
+          </article>
+          </div>
         </div>
       </section>
 
@@ -140,7 +178,7 @@
           <h2 class="blog-cta__title" id="blog-cta-h">ดู xNinja ทำงานจริง</h2>
           <p class="blog-cta__text">ติดต่อทีม Hundred Plus เพื่อนัดหมายสาธิตฟรี และสัมผัสว่า xNinja จะเปลี่ยนวิธีการทำงานของทีมคุณได้อย่างไร</p>
         </div>
-        <a class="btn btn--arrow btn--white" href="../apply/">นัดหมายสาธิต <img src="../../assets/img/common/arrow-right-white.svg" alt="" width="18" height="11"></a>
+        <a class="btn btn--arrow btn--white" href="../apply/">Book a Demo <img src="../../assets/img/common/arrow-right-white.svg" alt="" width="18" height="11"></a>
       </aside>
     </div>
   </main>
@@ -167,5 +205,6 @@
   </footer>
 
   <script src="../../assets/js/main.js?v=20261127a" defer></script>
+  <script src="../../assets/js/blog-tabs.js?v=20261201a" defer></script>
 </body>
 </html>

@@ -4,18 +4,24 @@
   var galleries = document.querySelectorAll("[data-gallery]");
   if (!galleries.length) return;
 
+  var L = {
+    "zh": ["相片輪播", "關閉", "上一張", "下一張"],
+    "th": ["สไลด์โชว์ภาพ", "ปิด", "ภาพก่อนหน้า", "ภาพถัดไป"],
+    "id": ["Tayangan foto", "Tutup", "Foto sebelumnya", "Foto berikutnya"]
+  }[(document.documentElement.lang || "en").slice(0, 2)] || ["Photo slideshow", "Close", "Previous photo", "Next photo"];
+
   var box = document.createElement("div");
   box.className = "lightbox";
   box.hidden = true;
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-modal", "true");
-  box.setAttribute("aria-label", "Photo slideshow");
+  box.setAttribute("aria-label", L[0]);
   box.innerHTML =
     '<div class="lightbox__bar"><span class="lightbox__count" aria-live="polite"></span>' +
-    '<button class="lightbox__btn lightbox__close" type="button" aria-label="Close">&times;</button></div>' +
+    '<button class="lightbox__btn lightbox__close" type="button" aria-label="' + L[1] + '">&times;</button></div>' +
     '<div class="lightbox__track" tabindex="-1"></div>' +
-    '<button class="lightbox__btn lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous photo">&#8249;</button>' +
-    '<button class="lightbox__btn lightbox__nav lightbox__nav--next" type="button" aria-label="Next photo">&#8250;</button>';
+    '<button class="lightbox__btn lightbox__nav lightbox__nav--prev" type="button" aria-label="' + L[2] + '">&#8249;</button>' +
+    '<button class="lightbox__btn lightbox__nav lightbox__nav--next" type="button" aria-label="' + L[3] + '">&#8250;</button>';
   document.body.appendChild(box);
 
   var track = box.querySelector(".lightbox__track");

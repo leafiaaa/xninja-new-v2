@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../../assets/css/base.css?v=20261124m">
   <link rel="stylesheet" href="../../assets/css/layout.css?v=20261201a">
   <link rel="stylesheet" href="../../assets/css/components.css?v=20261124m">
-  <link rel="stylesheet" href="../../assets/css/pages/blog.css?v=20261127d">
+  <link rel="stylesheet" href="../../assets/css/pages/blog.css?v=20261201b">
 </head>
 <body class="blog-page">
   <a class="skip-link" href="#main">跳到主要內容</a>
@@ -92,46 +92,84 @@
 
   <main id="main">
     <div class="blog">
-      <a class="blog__back" href="../"><span aria-hidden="true">←</span> 首頁</a>
       <header class="blog__head">
         <p class="blog__eyebrow">xNinja 最新消息</p>
         <h1 class="blog__title">電子表單、簽核流程與 AI 知識管理的實用洞察</h1>
       </header>
 
-      <section aria-labelledby="latest-h">
-        <h2 class="blog__label" id="latest-h">最新文章</h2>
+      <section aria-labelledby="popular-h">
+        <h2 class="blog__label" id="popular-h">最受歡迎</h2>
         <article class="feature">
-          <img class="feature__img" src="../../assets/img/home/article-restrict-ai.webp" alt="" width="1200" height="514">
+          <img class="feature__img" src="../../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462">
           <div class="feature__body">
-            <h3 class="feature__title"><a class="feature__link" href="restrict-ai-answers-by-user-permissions/">如何依使用者權限限制 AI 的回答</a></h3>
-            <p class="feature__excerpt">AI 知識管理實用指南：讓 AI 遵循既有的文件權限，只用使用者有權存取的內容回答，並說明存取規則設定、範例、權限維護與常見錯誤。</p>
-            <p class="post-meta"><span class="post-tag">知識管理</span><span class="post-meta__dot" aria-hidden="true"></span><time datetime="2026-11-27">2026 年 11 月 27 日</time></p>
+            <h3 class="feature__title"><a class="feature__link" href="xninjaworkshop/">Hundred Plus 於曼谷舉辦「用 xNinja 突破數位化瓶頸」工作坊</a></h3>
+            <p class="feature__excerpt">在曼谷 True Digital Park 舉辦的現場展示與 45 分鐘實作工作坊，帶參與者看見 xNinja AI Workhub 如何將 AI 導入企業流程管理與知識管理。</p>
+            <p class="post-meta"><span class="post-tag">活動</span><span class="post-meta__dot" aria-hidden="true"></span><time datetime="2026-11-24">2026 年 11 月 24 日</time></p>
             <span class="feature__read" aria-hidden="true">閱讀文章 →</span>
           </div>
         </article>
       </section>
 
-      <section aria-labelledby="more-h">
-        <h2 class="blog__label" id="more-h">更多文章</h2>
-        <div class="blog-grid">
-          <article class="blog-card">
-            <img class="blog-card__img" src="../../assets/img/home/article-approval-tw.webp" alt="" width="1200" height="514" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">電子簽核流程自動化： 成長型企業為何不可或缺</a></h3>
-            <p class="blog-card__excerpt">2026 AI 台灣未來商務展的參觀者如何看待簽核流程，以及 xNinja 如何協助各種規模的企業實現流程自動化。</p>
-            <p class="post-meta"><span class="post-tag">企業流程管理</span><time datetime="2026-06-24">2026 年 6 月 24 日</time></p>
+      <section class="blog-tabs" aria-label="依類別瀏覽文章">
+        <div class="blog-tabs__list" role="tablist" aria-label="文章類別">
+          <button class="blog-tabs__tab" type="button" role="tab" id="tab-events" aria-controls="events" aria-selected="true">活動</button>
+          <button class="blog-tabs__tab" type="button" role="tab" id="tab-products" aria-controls="products" aria-selected="false" tabindex="-1">產品</button>
+        </div>
+        <div class="blog-tabs__panel" id="events" role="tabpanel" aria-labelledby="tab-events" tabindex="0">
+          <div class="blog-grid">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="xninjaworkshop/">Hundred Plus 於曼谷舉辦「用 xNinja 突破數位化瓶頸」工作坊</a></h3>
+            <p class="blog-card__excerpt">在曼谷 True Digital Park 舉辦的現場展示與實作工作坊，展示 xNinja 如何將 AI 導入企業流程管理與知識管理。</p>
+            <p class="post-meta"><span class="post-tag">活動</span><time datetime="2026-11-24">2026 年 11 月 24 日</time></p>
           </article>
-          <article class="blog-card">
-            <img class="blog-card__img" src="../../assets/img/home/article-eform-tw.webp" alt="" width="1200" height="514" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/">把日常表單變成營運解答： 如何用 xNinja 發揮電子表單的最大價值</a></h3>
-            <p class="blog-card__excerpt">您送出的電子表單就是營運資料。看看人資、業務與財務團隊如何透過 xNinja 將它們轉化為報表與解答。</p>
-            <p class="post-meta"><span class="post-tag">企業流程管理</span><time datetime="2026-07-20">2026 年 7 月 20 日</time></p>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/xninja-at-smart-city-expo/expo-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="xninja-at-smart-city-expo/">2026 泰國智慧城市展：展現創新成果</a></h3>
+            <p class="blog-card__excerpt">在台灣 AI 解決方案館 F33 攤位的三天裡，我們為來自泰國及區域各地的訪客現場展示 xNinja。</p>
+            <p class="post-meta"><span class="post-tag">活動</span><time datetime="2026-11-20">2026 年 11 月 20 日</time></p>
           </article>
-          <article class="blog-card">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/visit-with-altotech-global/altotech-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="visit-with-altotech-global/">與 AltoTech Global 深化產業連結</a></h3>
+            <p class="blog-card__excerpt">泰國商務參訪第二天：與 AltoTech Global 在曼谷 Mint Tower Chula 進行簡報、交流與商務洽談。</p>
+            <p class="post-meta"><span class="post-tag">活動</span><time datetime="2026-11-17">2026 年 11 月 17 日</time></p>
+          </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/articles/visits-to-forth-corporation/forth-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="visits-to-forth-corporation/">Hundred Plus 參訪曼谷 Forth Corporation，探索跨境科技新視野</a></h3>
+            <p class="blog-card__excerpt">作為 2026 台泰 AI 數位解決方案合作計畫的一環，我們的泰國商務參訪從拜訪 Forth Corporation 展開。</p>
+            <p class="post-meta"><span class="post-tag">活動</span><time datetime="2026-11-16">2026 年 11 月 16 日</time></p>
+          </article>
+          </div>
+        </div>
+        <div class="blog-tabs__panel" id="products" role="tabpanel" aria-labelledby="tab-products" tabindex="0" hidden>
+          <div class="blog-grid">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/home/article-restrict-ai.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="restrict-ai-answers-by-user-permissions/">如何依使用者權限限制 AI 的回答</a></h3>
+            <p class="blog-card__excerpt">AI 知識管理實用指南：讓 AI 遵循既有的文件權限，只用使用者有權存取的內容回答，並說明存取規則設定、範例、權限維護與常見錯誤。</p>
+            <p class="post-meta"><span class="post-tag">知識管理</span><time datetime="2026-11-27">2026 年 11 月 27 日</time></p>
+          </article>
+            <article class="blog-card">
             <img class="blog-card__img" src="../../assets/img/home/article-manufacturers-tw.webp" alt="" width="1200" height="514" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/how-manufacturers-can-digitize-forms-and-approval-workflows/">製造業如何數位化表單與簽核流程？</a></h3>
             <p class="blog-card__excerpt">給製造業的實用指南：哪些表單應優先數位化、如何設計簽核流程、如何推行，以及該衡量哪些指標。</p>
             <p class="post-meta"><span class="post-tag">企業流程管理</span><time datetime="2026-09-16">2026 年 9 月 16 日</time></p>
           </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/home/article-eform-tw.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/">把日常表單變成營運解答：如何用 xNinja 發揮電子表單的最大價值</a></h3>
+            <p class="blog-card__excerpt">您送出的電子表單就是營運資料。看看人資、業務與財務團隊如何透過 xNinja 將它們轉化為報表與解答。</p>
+            <p class="post-meta"><span class="post-tag">企業流程管理</span><time datetime="2026-07-20">2026 年 7 月 20 日</time></p>
+          </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../../assets/img/home/article-approval-tw.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">電子簽核流程自動化： 成長型企業為何不可或缺</a></h3>
+            <p class="blog-card__excerpt">2026 AI 台灣未來商務展的參觀者如何看待簽核流程，以及 xNinja 如何協助各種規模的企業實現流程自動化。</p>
+            <p class="post-meta"><span class="post-tag">企業流程管理</span><time datetime="2026-06-24">2026 年 6 月 24 日</time></p>
+          </article>
+          </div>
         </div>
       </section>
 
@@ -167,5 +205,6 @@
   </footer>
 
   <script src="../../assets/js/main.js?v=20261127a" defer></script>
+  <script src="../../assets/js/blog-tabs.js?v=20261201a" defer></script>
 </body>
 </html>
