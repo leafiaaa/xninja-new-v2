@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../assets/css/base.css?v=20261124m">
   <link rel="stylesheet" href="../assets/css/layout.css?v=20261201a">
   <link rel="stylesheet" href="../assets/css/components.css?v=20261124m">
-  <link rel="stylesheet" href="../assets/css/pages/blog.css?v=20261201a">
+  <link rel="stylesheet" href="../assets/css/pages/blog.css?v=20261201b">
 </head>
 <body class="blog-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -98,75 +98,79 @@
         <h1 class="blog__title">Insights on eForms, approval workflows, and AI knowledge management</h1>
       </header>
 
-      <nav class="blog-tabs" aria-label="Article categories">
-        <a class="blog-tabs__link" href="#events">Events</a>
-        <a class="blog-tabs__link" href="#products">Products</a>
-      </nav>
-
-      <section aria-labelledby="latest-h">
-        <h2 class="blog__label" id="latest-h">Latest article</h2>
+      <section aria-labelledby="popular-h">
+        <h2 class="blog__label" id="popular-h">Most popular</h2>
         <article class="feature">
-          <img class="feature__img" src="../assets/img/home/article-restrict-ai.webp" alt="" width="1200" height="514">
+          <img class="feature__img" src="../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462">
           <div class="feature__body">
-            <h3 class="feature__title"><a class="feature__link" href="restrict-ai-answers-by-user-permissions/">How to Restrict AI Answers Based on User Permissions</a></h3>
-            <p class="feature__excerpt">A practical guide to permission-based AI answers: make AI follow your document permissions, choose the right access rules, keep them accurate, and avoid common mistakes.</p>
-            <p class="post-meta"><span class="post-tag">Knowledge Management</span><span class="post-meta__dot" aria-hidden="true"></span><time datetime="2026-11-27">27 November 2026</time></p>
+            <h3 class="feature__title"><a class="feature__link" href="xninjaworkshop/">Hundred Plus Hosts “Break Through Digitalization Bottlenecks with xNinja” Workshop in Bangkok</a></h3>
+            <p class="feature__excerpt">A live demo and 45-minute hands-on workshop at True Digital Park in Bangkok showed how xNinja AI Workhub brings AI to Business Process Management and Knowledge Management.</p>
+            <p class="post-meta"><span class="post-tag">Events</span><span class="post-meta__dot" aria-hidden="true"></span><time datetime="2026-11-24">24 November 2026</time></p>
             <span class="feature__read" aria-hidden="true">Read article →</span>
           </div>
         </article>
       </section>
 
-      <section class="blog-section" id="events" aria-labelledby="events-h">
-        <h2 class="blog__label" id="events-h">Events</h2>
-        <div class="blog-grid">
-          <article class="blog-card">
-            <img class="blog-card__img" src="../assets/img/articles/xninja-at-smart-city-expo/expo-banner.webp" alt="" width="2448" height="924" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="xninja-at-smart-city-expo/">Showcasing Innovation at Thailand Smart City Expo 2026</a></h3>
-            <p class="blog-card__excerpt">Three days at Booth #F33 in the Taiwan AI Solutions Pavilion, with live xNinja demos for visitors from across Thailand and the region.</p>
-            <p class="post-meta"><span class="post-tag">Events</span><time datetime="2026-11-20">20 November 2026</time></p>
-          </article>
-          <article class="blog-card">
+      <section class="blog-tabs" aria-label="Articles by category">
+        <div class="blog-tabs__list" role="tablist" aria-label="Article categories">
+          <button class="blog-tabs__tab" type="button" role="tab" id="tab-events" aria-controls="events" aria-selected="true">Events</button>
+          <button class="blog-tabs__tab" type="button" role="tab" id="tab-products" aria-controls="products" aria-selected="false" tabindex="-1">Products</button>
+        </div>
+        <div class="blog-tabs__panel" id="events" role="tabpanel" aria-labelledby="tab-events" tabindex="0">
+          <div class="blog-grid">
+            <article class="blog-card">
             <img class="blog-card__img" src="../assets/img/articles/xninjaworkshop/workshop-banner.webp" alt="" width="1224" height="462" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="xninjaworkshop/">Hundred Plus Hosts “Break Through Digitalization Bottlenecks with xNinja” Workshop in Bangkok</a></h3>
             <p class="blog-card__excerpt">A live demo and hands-on workshop at True Digital Park in Bangkok showed how xNinja brings AI to BPM and Knowledge Management.</p>
             <p class="post-meta"><span class="post-tag">Events</span><time datetime="2026-11-24">24 November 2026</time></p>
           </article>
-          <article class="blog-card">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../assets/img/articles/xninja-at-smart-city-expo/expo-banner.webp" alt="" width="2448" height="924" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="xninja-at-smart-city-expo/">Showcasing Innovation at Thailand Smart City Expo 2026</a></h3>
+            <p class="blog-card__excerpt">Three days at Booth #F33 in the Taiwan AI Solutions Pavilion, with live xNinja demos for visitors from across Thailand and the region.</p>
+            <p class="post-meta"><span class="post-tag">Events</span><time datetime="2026-11-20">20 November 2026</time></p>
+          </article>
+            <article class="blog-card">
             <img class="blog-card__img" src="../assets/img/articles/visit-with-altotech-global/altotech-banner.webp" alt="" width="2448" height="924" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="visit-with-altotech-global/">Deepening Industry Connections with AltoTech Global</a></h3>
             <p class="blog-card__excerpt">Day two of our Thailand business mission: a briefing, presentations and networking with AltoTech Global at Mint Tower Chula, Bangkok.</p>
             <p class="post-meta"><span class="post-tag">Events</span><time datetime="2026-11-17">17 November 2026</time></p>
           </article>
-          <article class="blog-card">
+            <article class="blog-card">
             <img class="blog-card__img" src="../assets/img/articles/visits-to-forth-corporation/forth-banner.webp" alt="" width="2448" height="924" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="visits-to-forth-corporation/">Hundred Plus Corporation Explores Fresh Cross-Border Tech Perspectives with Forth Corporation in Bangkok</a></h3>
             <p class="blog-card__excerpt">Our Thailand business mission began with a visit to Forth Corporation, as part of the 2026 Taiwan-Thailand AI Digital Solutions Partnership.</p>
             <p class="post-meta"><span class="post-tag">Events</span><time datetime="2026-11-16">16 November 2026</time></p>
           </article>
+          </div>
         </div>
-      </section>
-
-      <section class="blog-section" id="products" aria-labelledby="products-h">
-        <h2 class="blog__label" id="products-h">Products</h2>
-        <div class="blog-grid">
-          <article class="blog-card">
-            <img class="blog-card__img" src="../assets/img/home/article-approval.webp" alt="" width="1200" height="514" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">Approval Workflow Automation: Why Growing Businesses Need It</a></h3>
-            <p class="blog-card__excerpt">What visitors to AI Taiwan Future Commerce Expo 2026 told us about approval workflows, and how xNinja helps businesses of every size automate them.</p>
-            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-06-24">24 June 2026</time></p>
+        <div class="blog-tabs__panel" id="products" role="tabpanel" aria-labelledby="tab-products" tabindex="0" hidden>
+          <div class="blog-grid">
+            <article class="blog-card">
+            <img class="blog-card__img" src="../assets/img/home/article-restrict-ai.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="restrict-ai-answers-by-user-permissions/">How to Restrict AI Answers Based on User Permissions</a></h3>
+            <p class="blog-card__excerpt">A practical guide to permission-based AI answers: make AI follow your document permissions, choose the right access rules, keep them accurate, and avoid common mistakes.</p>
+            <p class="post-meta"><span class="post-tag">Knowledge Management</span><time datetime="2026-11-27">27 November 2026</time></p>
           </article>
-          <article class="blog-card">
-            <img class="blog-card__img" src="../assets/img/home/article-eform.webp" alt="" width="1200" height="514" loading="lazy">
-            <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/">Turn Everyday Forms Into Business Answers: How to Maximize Your eForms with xNinja</a></h3>
-            <p class="blog-card__excerpt">Your submitted eForms are operational data. See how HR, Sales and Finance teams turn them into reports and answers with xNinja.</p>
-            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-07-20">20 July 2026</time></p>
-          </article>
-          <article class="blog-card">
+            <article class="blog-card">
             <img class="blog-card__img" src="../assets/img/home/article-manufacturers.png" alt="" width="1200" height="514" loading="lazy">
             <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/how-manufacturers-can-digitize-forms-and-approval-workflows/">How Manufacturers Can Digitize Forms and Approval Workflows?</a></h3>
             <p class="blog-card__excerpt">A practical guide for manufacturers: which forms to digitize first, how to design approval workflows, how to roll them out and what to measure.</p>
             <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-09-16">16 September 2026</time></p>
           </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../assets/img/home/article-eform.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="maximize-eForm-with-xNinja/">Turn Everyday Forms Into Business Answers: How to Maximize Your eForms with xNinja</a></h3>
+            <p class="blog-card__excerpt">Your submitted eForms are operational data. See how HR, Sales and Finance teams turn them into reports and answers with xNinja.</p>
+            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-07-20">20 July 2026</time></p>
+          </article>
+            <article class="blog-card">
+            <img class="blog-card__img" src="../assets/img/home/article-approval.webp" alt="" width="1200" height="514" loading="lazy">
+            <h3 class="blog-card__title"><a class="blog-card__link" href="approval-workflow-automation/">Approval Workflow Automation: Why Growing Businesses Need It</a></h3>
+            <p class="blog-card__excerpt">What visitors to AI Taiwan Future Commerce Expo 2026 told us about approval workflows, and how xNinja helps businesses of every size automate them.</p>
+            <p class="post-meta"><span class="post-tag">Business Process Management</span><time datetime="2026-06-24">24 June 2026</time></p>
+          </article>
+          </div>
         </div>
       </section>
 
@@ -202,5 +206,6 @@
   </footer>
 
   <script src="../assets/js/main.js?v=20261127a" defer></script>
+  <script src="../assets/js/blog-tabs.js?v=20261201a" defer></script>
 </body>
 </html>
