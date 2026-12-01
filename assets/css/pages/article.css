@@ -4,6 +4,11 @@
    ========================================================= */
 
 .article { width: 100%; max-width: var(--max); margin: 11px auto 0; padding: 0 28px; display: flex; flex-direction: column; gap: 28px; }
+.article__back {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin: 12px 0 -10px;
+  font-weight: 500; font-size: 15px; color: var(--muted); transition: color .2s, gap .2s;
+}
+.article__back:hover, .article__back:focus-visible { color: var(--blue); gap: 12px; }
 .article__banner { width: 100%; height: auto; aspect-ratio: 1224 / 462; object-fit: cover; }
 
 /* ---------- Title + meta ---------- */
