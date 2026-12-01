@@ -10,7 +10,7 @@ change BASE below (e.g. "https://www.xninja.biz") and run it again.
 """
 import html, json, os, re, datetime
 
-BASE = "https://leafiaaa.github.io/en-xninja-new"   # ← change to the real domain when the site moves
+BASE = "https://leafiaaa.github.io/xninja-new-version2"   # ← change to the real domain when the site moves
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = {  # folder prefix → (hreflang, og:locale, share image)

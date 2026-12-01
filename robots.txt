@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leafiaaa.github.io/en-xninja-new/sitemap.xml
+Sitemap: https://leafiaaa.github.io/xninja-new-version2/sitemap.xml
