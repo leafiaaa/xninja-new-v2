@@ -1,4 +1,4 @@
-/* Floating "Book a Demo" launcher (homepages).
+/* Floating "Book a Demo" launcher (homepages and skill pages).
    It appears once the visitor scrolls past the hero. Pressing it opens a panel with the
    real 3-step form (apply/?embed=1), loaded the first time the panel opens.
    Texts and the form address come from the <script> tag's data-* attributes. */
@@ -130,7 +130,7 @@
   });
 
   // show the launcher once the visitor has scrolled past (most of) the hero
-  var hero = document.querySelector(".hero");
+  var hero = document.querySelector(".hero, .skill-hero");
   var ticking = false;
   function update() {
     ticking = false;
