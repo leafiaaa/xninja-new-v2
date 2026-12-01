@@ -19,6 +19,7 @@ Plain HTML, CSS and JavaScript with no build step and no dependencies, ready for
 | `/articles/xninjaworkshop/` | `articles/xninjaworkshop/index.html` | `/en/articles/xninjaworkshop` (English only; photo collages open a slideshow via `assets/js/gallery.js`) |
 | `/articles/visits-to-forth-corporation/` | `articles/visits-to-forth-corporation/index.html` | `/en/articles/visits-to-forth-corporation` (English only; banner source in `tools/banners/`) |
 | `/articles/visit-with-altotech-global/` | `articles/visit-with-altotech-global/index.html` | `/en/articles/visit-with-altotech-global` (English only; banner source in `tools/banners/`) |
+| `/articles/xninja-at-smart-city-expo/` | `articles/xninja-at-smart-city-expo/index.html` | `/en/articles/xninja-at-smart-city-expo` (English only; banner source in `tools/banners/`) |
 | `/apply/` | `apply/index.html` | `/en/apply` (3-step Book a demo form; `assets/js/apply.js`) |
 | any missing page | `404.html` | — |
 
@@ -55,7 +56,7 @@ To change a brand color, edit the variables at the top of `base.css`.
 
 ## Article banners
 
-The event-article banners are editable frames on the Figma **Illustrations** page: `visitsToForthCorporation-banner` and `visitWithAltotechGlobal-banner` (1224×462). Edit them there and export at 2x as WebP to `assets/img/articles/<article>/…-banner.webp`. HTML versions of the same banners are in `tools/banners/`.
+The event-article banners are editable frames on the Figma **Illustrations** page: `visitsToForthCorporation-banner`, `visitWithAltotechGlobal-banner` and `xninjaAtSmartCityExpo-banner` (1224×462). Edit them there and export at 2x as WebP to `assets/img/articles/<article>/…-banner.webp`. HTML versions of the same banners are in `tools/banners/`.
 
 ## Still to add
 
