@@ -1,3 +1,5 @@
+@font-face { font-family: "Montserrat"; font-weight: 500; font-style: italic; font-display: swap; src: url("../../fonts/montserrat-latin-500-italic.woff2") format("woff2"); }
+
 /* =========================================================
    pages/article.css — article pages
    Structure: banner · title + meta · body (main + sticky TOC) · FAQ
@@ -32,6 +34,7 @@
 /* ---------- Prose ---------- */
 .prose { display: flex; flex-direction: column; gap: 24px; font-size: 22px; line-height: 1.5; color: var(--text-article); scroll-margin-top: calc(var(--header-h) + 16px); }
 .prose strong { font-weight: 700; color: var(--navy-ink); }
+.prose em { font-style: italic; font-weight: 500; }
 .prose a { font-weight: 700; color: var(--blue-600); }
 .prose a:hover { text-decoration: underline; }
 .prose h2 { font-weight: 600; font-size: 42px; line-height: 1.17; color: var(--navy-ink); }
