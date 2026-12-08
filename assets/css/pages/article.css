@@ -37,6 +37,8 @@
 .prose h2 { font-weight: 600; font-size: 42px; line-height: 1.17; color: var(--navy-ink); }
 .prose h3 { font-weight: 600; font-size: 32px; line-height: 1.35; color: var(--navy-ink); }
 .prose ol { padding-left: 32px; list-style: decimal; }
+.prose ul { padding-left: 32px; list-style: disc; }
+.prose li + li { margin-top: 12px; }
 .prose figure img { width: 100%; height: auto; border-radius: 16px; }
 
 /* intro / short-answer box */
@@ -82,6 +84,8 @@
 /* photo collage → click to open a swipeable slideshow (assets/js/gallery.js) */
 .gallery { display: flex; flex-direction: column; gap: 12px; }
 .gallery__row { display: flex; gap: 12px; }
+.gallery__col { display: flex; flex-direction: column; gap: 12px; flex: calc(var(--ar)) 1 0; min-width: 0; }
+.gallery__col > .gallery__item { flex: 1 1 auto; aspect-ratio: auto; }
 .gallery__item { flex: calc(var(--ar)) 1 0; min-width: 0; aspect-ratio: var(--ar); padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #d9d9d9; cursor: zoom-in; }
 .gallery__item img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
 .gallery__item:hover img { transform: scale(1.04); }
@@ -123,7 +127,7 @@ body.has-lightbox { overflow: hidden; }
   .callout { padding: 20px; }
   .callout__title { font-size: 21px; }
   .article__main { gap: 40px; }
-  .gallery, .gallery__row { gap: 8px; }
+  .gallery, .gallery__row, .gallery__col { gap: 8px; }
   .gallery__item { border-radius: 8px; }
   .lightbox__slide { padding: 0 12px 24px; }
   .lightbox__nav { display: none; }

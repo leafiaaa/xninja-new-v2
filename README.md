@@ -56,7 +56,7 @@ To change a brand color, edit the variables at the top of `base.css`.
 
 ## Article banners
 
-The event-article banners are editable frames on the Figma **Illustrations** page: `visitsToForthCorporation-banner`, `visitWithAltotechGlobal-banner` and `xninjaAtSmartCityExpo-banner` (1224×462). Edit them there and export at 2x as WebP to `assets/img/articles/<article>/…-banner.webp`. HTML versions of the same banners are in `tools/banners/`.
+The event-article banners are editable frames on the Figma **Illustrations** page: `visitsToForthCorporation-banner`, `visitWithAltotechGlobal-banner` and `xninjaAtSmartCityExpo-banner` (1224×462). Their wording now follows the Day 1 / Day 2 / Day 3–5 titles. Edit them there and export at 2x as WebP to `assets/img/articles/<article>/…-banner.webp`. HTML versions of the same banners are in `tools/banners/`.
 
 ## Still to add
 
