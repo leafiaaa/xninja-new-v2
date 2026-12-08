@@ -72,8 +72,11 @@
 @media (hover: none) {
   .blog-card { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
   .blog-card:active { background: #f3f4f6; border-color: #dfe3ea; transform: scale(.985); }
-  .feature:active .feature__img { transform: scale(.985); }
-  .feature:active .feature__title { color: var(--blue); }
+  .feature { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  .feature:is(:hover, :focus-within) .feature__img { transform: none; box-shadow: var(--shadow-card); }
+  .feature:is(:hover, :focus-within, :active) .feature__title { color: var(--navy-ink); }
+  .feature__img { transition: transform .2s ease, filter .18s ease; }
+  .feature:active .feature__img { transform: scale(.985); filter: brightness(.95) saturate(.9); }
 }
 
 /* Demo band */
