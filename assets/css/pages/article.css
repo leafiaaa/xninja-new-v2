@@ -6,11 +6,6 @@
    ========================================================= */
 
 .article { width: 100%; max-width: var(--max); margin: 11px auto 0; padding: 0 28px; display: flex; flex-direction: column; gap: 28px; }
-/* "See other articles →" at the bottom left of every article (same blue as "See more articles") */
-.article__more { margin-top: 48px; }
-.article__more a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 16px; color: var(--blue); transition: gap .2s; }
-.article__more a:hover, .article__more a:focus-visible { gap: 12px; text-decoration: underline; text-underline-offset: 4px; }
-@media (prefers-reduced-motion: reduce) { .article__more a { transition: none; } }
 .article__banner { width: 100%; height: auto; aspect-ratio: auto; object-fit: cover; }  /* each banner keeps its own shape */
 
 /* ---------- Title + meta ---------- */
