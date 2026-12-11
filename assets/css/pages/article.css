@@ -6,12 +6,12 @@
    ========================================================= */
 
 .article { width: 100%; max-width: var(--max); margin: 11px auto 0; padding: 0 28px; display: flex; flex-direction: column; gap: 28px; }
-.article__back {
-  align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin: 12px 0 -10px;
-  font-weight: 500; font-size: 15px; color: var(--muted); transition: color .2s, gap .2s;
-}
-.article__back:hover, .article__back:focus-visible { color: var(--blue); gap: 12px; }
-.article__banner { width: 100%; height: auto; aspect-ratio: 1224 / 462; object-fit: cover; }
+/* "See other articles →" at the bottom left of every article (same blue as "See more articles") */
+.article__more { margin-top: 48px; }
+.article__more a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 16px; color: var(--blue); transition: gap .2s; }
+.article__more a:hover, .article__more a:focus-visible { gap: 12px; text-decoration: underline; text-underline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .article__more a { transition: none; } }
+.article__banner { width: 100%; height: auto; aspect-ratio: auto; object-fit: cover; }  /* each banner keeps its own shape */
 
 /* ---------- Title + meta ---------- */
 .article__header { display: flex; flex-direction: column; gap: 20px; }
@@ -135,3 +135,37 @@ body.has-lightbox { overflow: hidden; }
   .lightbox__slide { padding: 0 12px 24px; }
   .lightbox__nav { display: none; }
 }
+
+/* "Other articles": three cards between the article and the FAQ (same cards as the Articles page) */
+.article-related { width: 100%; max-width: var(--max); margin: 56px auto 24px; padding: 0 28px; display: flex; flex-direction: column; gap: 24px; }
+.article-related__title { font-weight: 700; font-size: 28px; color: var(--navy-ink); }
+.article-related .blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.article-related .blog-card {
+  position: relative; display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 22px;
+  background: #fff; border: 1px solid #e4e8f0; border-radius: 16px;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background-color .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.article-related .blog-card:hover, .article-related .blog-card:focus-within { transform: translateY(-4px); box-shadow: -3px 12px 14px 0 #d3eaff; border-color: #cfe0fb; }
+.article-related .blog-card__img { width: 100%; height: auto; object-fit: cover; border-radius: 10px; }
+.article-related .blog-card__title { padding: 0 6px; font-weight: 600; font-size: 19px; line-height: 1.35; color: var(--ink); transition: color .2s; }
+.article-related .blog-card:hover .blog-card__title, .article-related .blog-card:focus-within .blog-card__title { color: var(--blue); }
+.article-related .blog-card__link { color: inherit; }
+.article-related .blog-card__link::after { content: ""; position: absolute; inset: 0; border-radius: 16px; }
+.article-related .blog-card__excerpt {
+  padding: 0 6px; font-size: 14.5px; line-height: 1.6; color: var(--muted);
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+}
+.article-related .post-meta { margin-top: auto; padding: 0 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 14px; color: var(--muted); }
+.article-related .post-tag { display: inline-flex; padding: 4px 12px; border-radius: 100px; background: #e3eeff; color: var(--blue); font-weight: 600; font-size: 13px; }
+@media (hover: none) {
+  .article-related .blog-card { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  .article-related .blog-card:active { background: #f3f4f6; border-color: #dfe3ea; transform: scale(.985); }
+}
+@media (max-width: 1024px) { .article-related .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .article-related { margin-top: 40px; }
+  .article-related__title { font-size: 24px; }
+  .article-related .blog-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .article-related .blog-card { transition: none; } }
