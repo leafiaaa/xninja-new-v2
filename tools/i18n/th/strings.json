@@ -236,7 +236,7 @@
  "How is xNinja.Business Process Management different from traditional BPM software?<0></0>": "xNinja.Business Process Management แตกต่างจากซอฟต์แวร์ BPM ทั่วไปอย่างไร?<0></0>",
  "xNinja.Business Process Management uses AI technology to accelerate digital transformation. xNinja helps businesses create digital forms in seconds, reduce manual data entry with OCR, and more, making process digitalization faster and more efficient.": "xNinja.Business Process Management ผสาน AI เพื่อช่วยเร่งการเปลี่ยนผ่านสู่ดิจิทัล สามารถสร้าง eForm ได้ภายในไม่กี่วินาที ลดการป้อนข้อมูลด้วย OCR และช่วยให้การเปลี่ยนกระบวนการทำงานเป็นดิจิทัลรวดเร็วและมีประสิทธิภาพยิ่งขึ้น",
  "What types of business processes can xNinja.Business Process Management support?<0></0>": "xNinja.Business Process Management รองรับกระบวนการทำงานประเภทใดบ้าง?<0></0>",
- "xNinja.Business Process Management supports various business workflows and approval processes, including HR, procurement, finance, administration, and more helping organizations improve operational efficiency across departments.": "xNinja.Business Process Management รองรับเวิร์กโฟลว์ (Workflow) และกระบวนการอนุมัติที่หลากหลาย เช่น HR, จัดซื้อ (Procurement), การเงิน (Finance), งานธุรการ (Administration) และอื่น ๆ ช่วยเพิ่มประสิทธิภาพการทำงานในทุกแผนกขององค์กร",
+ "xNinja.Business Process Management supports various business workflows and approval processes, including HR, procurement, finance, administration, and more, helping organizations improve operational efficiency across departments.": "xNinja.Business Process Management รองรับเวิร์กโฟลว์ (Workflow) และกระบวนการอนุมัติที่หลากหลาย เช่น HR, จัดซื้อ (Procurement), การเงิน (Finance), งานธุรการ (Administration) และอื่น ๆ ช่วยเพิ่มประสิทธิภาพการทำงานในทุกแผนกขององค์กร",
  "xNinja.Business Process Management connects eForm design, workflow automation, reporting and analytics in one platform, with AI that designs eForms in seconds and extracts data from paper documents.": "xNinja.Business Process Management รวมการออกแบบแบบฟอร์มอิเล็กทรอนิกส์ ระบบขั้นตอนงานอัตโนมัติ รายงาน และการวิเคราะห์ไว้ในแพลตฟอร์มเดียว พร้อม AI ที่ออกแบบแบบฟอร์มได้ในไม่กี่วินาทีและดึงข้อมูลจากเอกสารกระดาษ",
  "Core features": "ฟีเจอร์หลัก",
  "eForm Designer in xNinja": "การออกแบบ eForm ใน xNinja",
@@ -253,7 +253,7 @@
  "Strict Knowledge Access Control": "",
  "<0>Dual Protection:</0> Set permissions and access levels based on knowledge types to provide dual protection for the company&#x27;s critical knowledge assets.": "",
  "<0>Change Safeguards:</0> Ensures that important organizational knowledge cannot be arbitrarily modified or deleted.": "",
- "Full-Text Search Keyword": "",
+ "Full-Text Keyword Search": "",
  "<0>Built-In Search Engine:</0> Provides full-text search functionality for knowledge points.": "",
  "<0>Usage Analytics:</0> Offers keyword clouds and graphical statistical reports, enabling the organization to accurately track usage needs, frequency, and departments of the knowledge.": "",
  "Add and Modification Strict Review": "",
@@ -281,7 +281,7 @@
  "xNinja.Knowledge Management creates, collects and manages organizational knowledge, with AI search, summaries and recommendations so employees find answers fast.": "",
  "Diverse Knowledge Type Creation in xNinja": "",
  "Strict Knowledge Access Control in xNinja": "",
- "Full-Text Search Keyword in xNinja": "",
+ "Full-Text Keyword Search in xNinja": "",
  "Add and Modification Strict Review in xNinja": "",
  "Play video: xNinja Knowledge Management": "เล่นวิดีโอ: xNinja Knowledge Management",
  "xNinja AI Workhub – Knowledge Management video": "xNinja AI Workhub – วิดีโอ Knowledge Management",
@@ -832,6 +832,5 @@
  "xNinja is designed to use <0>different LLMs for different specialized Skills</0>, as each LLM has its own strengths. This allows us to select the <1>most suitable model for each specific task</1>, delivering <2>better performance and results</2>.": "xNinja ได้รับการออกแบบให้<0>ใช้ LLM ที่แตกต่างกันสำหรับ Skills เฉพาะทางแต่ละด้าน</0> เนื่องจาก LLM แต่ละตัวมีจุดแข็งต่างกัน เราจึงเลือก<1>โมเดลที่เหมาะสมที่สุดสำหรับแต่ละงาน</1>ได้ เพื่อ<2>ประสิทธิภาพและผลลัพธ์ที่ดียิ่งขึ้น</2>",
  "Since 2004, Hundred Plus has helped several organizations in accelerating digital transformation through enterprise management software. Backed by ISO/IEC 27001-certified products and cloud services since 2015, we deliver secure, reliable, and cost-effective solutions.": "ตั้งแต่ปี 2004 Hundred Plus ได้ช่วยองค์กรหลายแห่งเร่งการเปลี่ยนผ่านสู่ดิจิทัลด้วยซอฟต์แวร์บริหารจัดการองค์กร ด้วยผลิตภัณฑ์และบริการคลาวด์ที่ได้รับการรับรอง ISO/IEC 27001 ตั้งแต่ปี 2015 เราจึงส่งมอบบริการที่ปลอดภัย เชื่อถือได้ และคุ้มค่า",
  "<0>xNinja.</0>Business Process Management": "<0>xNinja.</0>Business Process Management",
- "<0>xNinja.</0>Knowledge Management": "<0>xNinja.</0>Knowledge Management",
- "<0>xNinja.</0>ISO Management": "<0>xNinja.</0>ISO Management"
+ "<0>xNinja.</0>Knowledge Management": "<0>xNinja.</0>Knowledge Management"
 }

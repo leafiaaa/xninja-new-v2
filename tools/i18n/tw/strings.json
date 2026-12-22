@@ -236,7 +236,7 @@
  "How is xNinja.Business Process Management different from traditional BPM software?<0></0>": "xNinja.企業流程管理與傳統 BPM 軟體有何不同？<0></0>",
  "xNinja.Business Process Management uses AI technology to accelerate digital transformation. xNinja helps businesses create digital forms in seconds, reduce manual data entry with OCR, and more, making process digitalization faster and more efficient.": "xNinja.企業流程管理結合 AI 技術，協助企業在數秒內建立專屬的電子表單，並透過 OCR 減少人工資料輸入，讓流程更快速、更有效率。",
  "What types of business processes can xNinja.Business Process Management support?<0></0>": "xNinja.企業流程管理支援哪些類型的業務流程？<0></0>",
- "xNinja.Business Process Management supports various business workflows and approval processes, including HR, procurement, finance, administration, and more helping organizations improve operational efficiency across departments.": "xNinja.企業流程管理支援多元的企業單據與簽核流程，涵蓋人資、採購、財務與行政管理等面向，協助企業提升跨部門營運效率。",
+ "xNinja.Business Process Management supports various business workflows and approval processes, including HR, procurement, finance, administration, and more, helping organizations improve operational efficiency across departments.": "xNinja.企業流程管理支援多元的企業單據與簽核流程，涵蓋人資、採購、財務與行政管理等面向，協助企業提升跨部門營運效率。",
  "xNinja.Business Process Management connects eForm design, workflow automation, reporting and analytics in one platform, with AI that designs eForms in seconds and extracts data from paper documents.": "xNinja.企業流程管理整合電子表單設計、流程自動化、報表與數據分析於單一平台，AI 能秒速設計電子表單，並從紙本文件擷取資料。",
  "Core features": "功能特色",
  "eForm Designer in xNinja": "xNinja 的電子表單設計",
@@ -253,7 +253,7 @@
  "Strict Knowledge Access Control": "嚴謹的知識存取權限控管",
  "<0>Dual Protection:</0> Set permissions and access levels based on knowledge types to provide dual protection for the company&#x27;s critical knowledge assets.": "<0>雙重保護：</0>依據不同知識類型設定對應的權限與存取層級，為企業重要知識資產提供雙重保護機制。",
  "<0>Change Safeguards:</0> Ensures that important organizational knowledge cannot be arbitrarily modified or deleted.": "<0>異動保護：</0>確保關鍵組織知識受到完善治理，避免未經授權的任意修改或刪除。",
- "Full-Text Search Keyword": "全文檢索與知識分析",
+ "Full-Text Keyword Search": "全文檢索與知識分析",
  "<0>Built-In Search Engine:</0> Provides full-text search functionality for knowledge points.": "<0>內建搜尋引擎：</0>內建智慧搜尋引擎，提供關鍵字、全文檢索功能，協助使用者快速查找所需資訊。",
  "<0>Usage Analytics:</0> Offers keyword clouds and graphical statistical reports, enabling the organization to accurately track usage needs, frequency, and departments of the knowledge.": "<0>使用分析：</0>提供關鍵字雲與圖像化統計報表，讓組織精準掌握知識的使用需求、頻率與部門分布。",
  "Add and Modification Strict Review": "知識異動審核機制",
@@ -281,7 +281,7 @@
  "xNinja.Knowledge Management creates, collects and manages organizational knowledge, with AI search, summaries and recommendations so employees find answers fast.": "xNinja.知識管理協助建立、彙整與管理組織知識，結合 AI 搜尋、摘要與推薦，讓員工快速找到答案。",
  "Diverse Knowledge Type Creation in xNinja": "xNinja 的多元知識內容建立與管理",
  "Strict Knowledge Access Control in xNinja": "xNinja 的知識存取權限控管",
- "Full-Text Search Keyword in xNinja": "xNinja 的全文檢索與知識分析",
+ "Full-Text Keyword Search in xNinja": "xNinja 的全文檢索與知識分析",
  "Add and Modification Strict Review in xNinja": "xNinja 的知識異動審核機制",
  "Play video: xNinja Knowledge Management": "播放影片：xNinja 知識管理",
  "xNinja AI Workhub – Knowledge Management video": "xNinja AI Workhub – 知識管理影片",
@@ -832,6 +832,5 @@
  "xNinja is designed to use <0>different LLMs for different specialized Skills</0>, as each LLM has its own strengths. This allows us to select the <1>most suitable model for each specific task</1>, delivering <2>better performance and results</2>.": "xNinja 針對不同的專業技能<0>採用不同的大型語言模型（LLM）</0>，因為每個 LLM 各有所長。這讓我們能為每項任務<1>選用最合適的模型</1>，帶來<2>更佳的效能與成果</2>。",
  "Since 2004, Hundred Plus has helped several organizations in accelerating digital transformation through enterprise management software. Backed by ISO/IEC 27001-certified products and cloud services since 2015, we deliver secure, reliable, and cost-effective solutions.": "自 2004 年以來，Hundred Plus 透過企業管理軟體，協助多家組織加速數位轉型。我們的產品與雲端服務自 2015 年起即取得 ISO/IEC 27001 認證，為您帶來安全、可靠且具成本效益的服務。",
  "<0>xNinja.</0>Business Process Management": "<0>xNinja.</0>企業流程管理",
- "<0>xNinja.</0>Knowledge Management": "<0>xNinja.</0>知識管理",
- "<0>xNinja.</0>ISO Management": "<0>xNinja.</0>ISO 管理"
+ "<0>xNinja.</0>Knowledge Management": "<0>xNinja.</0>知識管理"
 }

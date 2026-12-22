@@ -148,7 +148,6 @@
 .skill--soon { background: linear-gradient(to bottom, #eceef1, #f7f8f9); box-shadow: 4px 4px 4px rgba(120, 128, 140, .16); }
 .skill--soon .skill__art { filter: grayscale(1); opacity: .45; }
 .skill--soon .skill__icon { background: linear-gradient(to bottom, #a3a9b3, #b9bec6); }
-.skill--soon .skill__title, .skill--soon .skill__brand { color: #6b7280; }
 .skill--soon .tag-soon { color: #6b7280; border-color: #d3d7dd; background: #fff; }
 .skill__icon { position: absolute; left: 24px; top: 24px; width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center; }
 .skill__icon img { width: auto; height: 26px; }
