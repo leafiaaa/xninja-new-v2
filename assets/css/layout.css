@@ -52,9 +52,10 @@ main { display: flex; flex-direction: column; gap: var(--section-gap); }
 .mega__title { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 16px; color: var(--navy); white-space: nowrap; }
 .mega__desc { font-weight: 400; font-size: 13px; color: var(--grey-500); }
 .mega__item:hover .mega__title, .mega__item[aria-current] .mega__title { color: var(--blue); }
-.mega__soon { padding: 2px 8px; border-radius: 100px; background: #e7f6f6; color: #2fa9ad; font-weight: 700; font-size: 11px; letter-spacing: .2px; }
+.mega__soon { padding: 2px 8px; border-radius: 100px; background: #eceef1; color: #6b7280; font-weight: 700; font-size: 11px; letter-spacing: .2px; }
 .mega__item.is-disabled { cursor: default; }
-.mega__item.is-disabled .mega__title { color: #8a93a6; }
+.mega__item.is-disabled .mega__title { color: #6b7280; }
+.mega__item.is-disabled .dropdown__icon { background: linear-gradient(to bottom, #a3a9b3, #b9bec6); }
 .dropdown__icon { flex: none; width: 44px; height: 40px; border-radius: 11px; display: flex; align-items: center; justify-content: center; }
 .dropdown__icon img { width: 22px; height: auto; }
 .dropdown__icon--bpm { background: linear-gradient(to bottom, #355caa, #4c74b9); }

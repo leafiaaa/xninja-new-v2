@@ -144,8 +144,12 @@
   .skill:has(.skill__link) .skill__art { transform: translateY(-14px); }
 }
 .skill .tag-soon { position: absolute; right: 22px; top: 22px; z-index: 4; }
-/* not available yet: faded illustration + "Coming soon" tag */
-.skill--soon .skill__art { opacity: .45; }
+/* not available yet: the whole card is grey + "Coming soon" tag */
+.skill--soon { background: linear-gradient(to bottom, #eceef1, #f7f8f9); box-shadow: 4px 4px 4px rgba(120, 128, 140, .16); }
+.skill--soon .skill__art { filter: grayscale(1); opacity: .45; }
+.skill--soon .skill__icon { background: linear-gradient(to bottom, #a3a9b3, #b9bec6); }
+.skill--soon .skill__title, .skill--soon .skill__brand { color: #6b7280; }
+.skill--soon .tag-soon { color: #6b7280; border-color: #d3d7dd; background: #fff; }
 .skill__icon { position: absolute; left: 24px; top: 24px; width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center; }
 .skill__icon img { width: auto; height: 26px; }
 .skill__icon--km img { height: 22px; } /* solid shape: looks bigger than the others at the same height */
@@ -441,7 +445,6 @@ html:lang(th) .fcard--analyze .fcard__bg { height: 204px; }
 .skill__brand { display: block; font-size: 16px; line-height: 20px; color: #52648a; }
 .skill__title--bpm { color: #0156d7; }
 .skill__title--km { color: #4a922a; }
-.skill__title--iso { color: #1f8387; }
 .skill__foot { order: 2; width: 403px; transition: transform .3s ease; }
 .skill .skill__desc { position: static; width: auto; min-height: 2lh; font-weight: 500; }
 .skill__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
