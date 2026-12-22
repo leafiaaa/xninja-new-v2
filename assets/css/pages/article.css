@@ -91,10 +91,10 @@
 
 .lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: rgba(10, 18, 34, .94); color: #fff; }
 .lightbox[hidden] { display: none; }
-.lightbox__bar { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; font-size: 15px; }
-.lightbox__track { flex: 1; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior: contain; }
+.lightbox__bar { position: absolute; inset: 0 0 auto; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; font-size: 15px; }
+.lightbox__track { flex: 1; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior: contain; touch-action: pan-x pinch-zoom; }
 .lightbox__track::-webkit-scrollbar { display: none; }
-.lightbox__slide { flex: 0 0 100%; scroll-snap-align: center; display: flex; align-items: center; justify-content: center; padding: 0 72px 40px; }
+.lightbox__slide { flex: 0 0 100%; scroll-snap-align: center; display: flex; align-items: center; justify-content: center; padding: 76px 72px; } /* same space above and below: photo sits in the exact centre */
 .lightbox__slide img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; }
 .lightbox__btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.14); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; transition: background .2s; }
 .lightbox__btn:hover, .lightbox__btn:focus-visible { background: rgba(255,255,255,.28); }
@@ -102,7 +102,7 @@
 .lightbox__nav { position: absolute; top: 50%; transform: translateY(-50%); }
 .lightbox__nav--prev { left: 16px; }
 .lightbox__nav--next { right: 16px; }
-body.has-lightbox { overflow: hidden; }
+body.has-lightbox { position: fixed; left: 0; right: 0; width: 100%; overflow: hidden; } /* top is set by gallery.js */
 
 /* article FAQ sits in a full-width band */
 .article-faq { padding-top: 4px; scroll-margin-top: calc(var(--header-h) + 16px); }
@@ -127,7 +127,7 @@ body.has-lightbox { overflow: hidden; }
   .article__main { gap: 40px; }
   .gallery, .gallery__row, .gallery__col { gap: 8px; }
   .gallery__item { border-radius: 8px; }
-  .lightbox__slide { padding: 0 12px 24px; }
+  .lightbox__slide { padding: 76px 12px; }
   .lightbox__nav { display: none; }
 }
 

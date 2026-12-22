@@ -29,7 +29,20 @@
   var prev = box.querySelector(".lightbox__nav--prev");
   var next = box.querySelector(".lightbox__nav--next");
   var closeBtn = box.querySelector(".lightbox__close");
-  var total = 0, current = 0, opener = null;
+  var total = 0, current = 0, opener = null, pageY = 0;
+
+  /* iPhone Safari ignores overflow:hidden on <body> and can shift a fixed overlay while the page
+     behind it is scrolled. So pin the page in place while the slideshow is open, then put it back. */
+  function lockPage() {
+    pageY = window.scrollY;
+    document.body.style.top = -pageY + "px";
+    document.body.classList.add("has-lightbox");
+  }
+  function unlockPage() {
+    document.body.classList.remove("has-lightbox");
+    document.body.style.top = "";
+    window.scrollTo({ top: pageY, left: 0, behavior: "instant" });
+  }
 
   function update() {
     count.textContent = (current + 1) + " / " + total;
@@ -55,15 +68,16 @@
       track.appendChild(slide);
     });
     opener = btn;
+    lockPage();
     box.hidden = false;
-    document.body.classList.add("has-lightbox");
     go(index, false);
-    closeBtn.focus();
+    closeBtn.focus({ preventScroll: true });
   }
   function close() {
+    if (box.hidden) return;
     box.hidden = true;
-    document.body.classList.remove("has-lightbox");
-    if (opener) opener.focus();
+    unlockPage();
+    if (opener) opener.focus({ preventScroll: true });
   }
 
   galleries.forEach(function (g) {
