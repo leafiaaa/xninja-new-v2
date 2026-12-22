@@ -455,9 +455,9 @@ html:lang(th) .fcard--analyze .fcard__bg { height: 204px; }
 /* Thai and Indonesian run a line longer */
 html:lang(th) .skill { height: 462px; }
 html:lang(th) .skills__scroller { height: 487px; }
-html:lang(id) .skill { height: 454px; }
-html:lang(id) .skills__scroller { height: 479px; }
+/* slightly tighter keywords so the longer Indonesian ones stay on one line */
+html:lang(id) .skill__tags { gap: 6px; }
+html:lang(id) .skill__tags li { padding-inline: 10px; }
 @media (max-width: 520px) {
   html:lang(th) .skills__scroller { height: 360px; }   /* cards are zoomed to .74 on phones */
-  html:lang(id) .skills__scroller { height: 354px; }
 }
