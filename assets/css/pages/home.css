@@ -234,11 +234,11 @@
   background: linear-gradient(to bottom, #fff, #eef5ff); text-align: center;
   display: flex; flex-direction: column; align-items: center; color: var(--navy-3);
 }
-.challenge--bpm { --c: #2c7eff; --icon: url("../../img/home/bpm-icon.svg"); }
-.challenge--km { --c: #6abd45; --icon: url("../../img/home/km-icon.svg"); }
+.challenge--bpm { --c: #2c7eff; --icon: url("../../img/home/bpm-icon-outline.svg"); }
+.challenge--km { --c: #6abd45; --icon: url("../../img/home/km-icon-outline.svg"); }
 .challenge--soon { --c: #8c9bb3; justify-content: center; gap: 22px; background: linear-gradient(to bottom, #f4f6f9, #e3e8ef); color: #44536b; }
-.challenge__icon { width: 84px; height: 84px; border-radius: 50%; background: #fff; box-shadow: 0 3px 12px rgba(46, 97, 178, .2); display: flex; align-items: center; justify-content: center; }
-.challenge__icon::before { content: ""; width: 44px; height: 40px; background: var(--ic); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.challenge__icon { width: 84px; height: 84px; border-radius: 50%; border: 2px solid #fff; background: linear-gradient(135deg, #fcfeff, #e8f5fa); display: flex; align-items: center; justify-content: center; }
+.challenge__icon::before { content: ""; width: 44px; height: 40px; background: var(--icon) center / contain no-repeat; }
 .challenge--bpm { --ic: #2f63b8; }
 .challenge--km { --ic: #4a922a; }
 .challenge__skill { margin-top: 12px; font-weight: 600; font-size: 16px; color: var(--ic); }
