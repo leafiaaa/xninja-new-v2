@@ -164,3 +164,36 @@ body.has-lightbox { overflow: hidden; }
   .article-related .blog-grid { grid-template-columns: 1fr; gap: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .article-related .blog-card { transition: none; } }
+
+
+/* ---------- Desktop / tablet sizes: narrower column, smaller text (phones keep the sizes above) ---------- */
+@media (min-width: 761px) {
+  .article { max-width: 1160px; margin-top: 32px; }   /* 1104px of content */
+  .article__title { max-width: 900px; font-size: 48px; letter-spacing: -.015em; }
+  .article__meta { font-size: 14px; }
+  .article__chip { height: 25px; padding: 0 12px; font-size: 12px; }
+  .prose { font-size: 18px; line-height: 1.65; gap: 20px; }
+  .prose h2 { font-size: 36px; line-height: 1.2; }
+  .prose h3 { font-size: 28px; line-height: 1.3; }
+  .callout__title { font-size: 22px; }
+  .callout__row { font-size: 16px; }
+  .callout__note { font-size: 14px; }
+  .quote { font-size: 18px; }
+  .check-list { font-size: 16px; line-height: 1.5; }
+  .check-list li::before { top: 3px; }
+  .value-block__title { font-size: 18px; }
+  .table { font-size: 16px; }
+  .table--compact { font-size: 14px; }
+  .toc a { font-size: 16px; }
+  .article-related { max-width: 1160px; }
+  .article-faq .faq { width: min(1056px, calc(100% - 2 * var(--gutter))); }
+  .article-faq .faq__title { font-size: 36px; }
+  .article-faq .faq__q { font-size: 18px; font-weight: 600; }
+  .article-faq .faq__a p { font-size: 16px; line-height: 1.5; }
+}
+@media (min-width: 1241px) {
+  .article__body { gap: 64px; }
+  .article__main { flex: 1 1 0; width: auto; max-width: 880px; }
+  .toc { width: 300px; }
+}
+.faq__a strong { font-weight: 700; }

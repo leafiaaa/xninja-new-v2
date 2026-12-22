@@ -31,6 +31,7 @@ ORG = {
 
 
 def text(s):
+    s = re.sub(r"</?(?:strong|em|b|a)\b[^>]*>", "", s)   # bold/links sit inside a sentence: no space around them
     return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s))).strip()
 
 
@@ -42,6 +43,8 @@ def pages():
             if not f.endswith(".html"):
                 continue
             rel = os.path.relpath(os.path.join(dirpath, f), ROOT).replace(os.sep, "/")
+            if 'http-equiv="refresh"' in open(os.path.join(dirpath, f), encoding="utf-8").read():
+                continue   # redirect left at an old address: no SEO block, not in the sitemap
             url = rel[:-len("index.html")] if rel.endswith("index.html") else rel
             prefix = next((p for p in ("tw/", "th/", "id/") if url.startswith(p)), "")
             yield rel, url, prefix, url[len(prefix):]

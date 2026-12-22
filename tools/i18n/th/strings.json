@@ -288,7 +288,6 @@
  "xNinja AI Workhub – Knowledge Management video": "xNinja AI Workhub – วิดีโอ Knowledge Management",
  "Articles – xNinja AI Workhub": "บทความ – xNinja AI Workhub",
  "xNinja News": "ข่าวสาร xNinja",
- "Insights on eForms, approval workflows, and AI knowledge management": "ข้อมูลเชิงลึกเรื่อง eForm ขั้นตอนการอนุมัติ และการจัดการความรู้ด้วย AI",
  "Most popular": "ยอดนิยม",
  "First Time in Thailand: Introducing xNinja AI Workhub Through Our First AI Workshop": "ครั้งแรกในประเทศไทย: แนะนำ xNinja AI Workhub ผ่านเวิร์กช็อป AI ครั้งแรกของเรา",
  "Our first AI workshop in Thailand welcomed 40 participants at True Digital Park, Bangkok, to try AI eForms, OCR, AI Archive and AI Knowledge Management in xNinja AI Workhub.": "เวิร์กช็อป AI ครั้งแรกของเราในประเทศไทยต้อนรับผู้เข้าร่วม 40 คนที่ True Digital Park กรุงเทพฯ เพื่อทดลองใช้แบบฟอร์มอิเล็กทรอนิกส์ด้วย AI, OCR, AI Archive และการจัดการความรู้ด้วย AI ใน xNinja AI Workhub",
@@ -774,5 +773,11 @@
  "Open photo 6: Visitors along the main aisle of the Taiwan AI Solutions Pavilion": "เปิดภาพที่ 6: ผู้เยี่ยมชมบนทางเดินหลักของศาลาโซลูชัน AI ไต้หวัน",
  "Visitors along the main aisle of the Taiwan AI Solutions Pavilion": "ผู้เยี่ยมชมบนทางเดินหลักของศาลาโซลูชัน AI ไต้หวัน",
  "Exhibitors of the Taiwan AI Solutions Pavilion with a Taiwan-Thailand AI Digital Solutions Partnership banner": "ผู้จัดแสดงในศาลาโซลูชัน AI ไต้หวันพร้อมป้าย Taiwan-Thailand AI Digital Solutions Partnership",
- "Other articles": "บทความอื่น ๆ"
+ "Other articles": "บทความอื่น ๆ",
+ "Keep up with the latest news from xNinja": "ติดตามข่าวสารล่าสุดจาก xNinja",
+ "Watch on TikTok — Hundred Plus TH <0>→</0>": "ดูบน TikTok — Hundred Plus TH <0>→</0>",
+ "<0>Yes.</0> xNinja allows businesses to <1>combine multiple Master Skills</1> to meet their needs. For example, <2>xNinja.Business Process Management</2> and <3>xNinja.Knowledge Management</3> can work together to <4>automate workflows</4>, <5>streamline processes</5>, and provide instant <6>access to organizational knowledge</6>.": "<0>ได้</0> xNinja ช่วยให้ธุรกิจ<1>ผสานการทำงานของ Master Skills หลายตัว</1>เพื่อตอบโจทย์ความต้องการ เช่น <2>xNinja.Business Process Management</2> และ <3>xNinja.Knowledge Management</3> สามารถทำงานร่วมกันเพื่อ<4>ทำให้ขั้นตอนงานเป็นอัตโนมัติ</4> <5>ปรับกระบวนการให้คล่องตัว</5> และ<6>เข้าถึงองค์ความรู้ขององค์กร</6>ได้ทันที",
+ "xNinja supports leading Large Language Models (LLMs), including <0>OpenAI</0> and <1>Google Gemini</1>. It can also connect to an <2>on-premise AI server</2> for greater control over security, privacy, and data governance.": "xNinja รองรับ Large Language Models (LLMs) ชั้นนำ รวมถึง <0>OpenAI</0> และ <1>Google Gemini</1> และยังเชื่อมต่อกับ<2>เซิร์ฟเวอร์ AI แบบ on-premise</2> ขององค์กรได้ เพื่อควบคุมความปลอดภัย ความเป็นส่วนตัว และธรรมาภิบาลข้อมูลได้มากขึ้น",
+ "<0>No.</0> xNinja currently provides <1>xNinja.Business Process Management</1> and <2>xNinja.Knowledge Management</2>, with <3>more AI Master Skills</3> continuously evolving to support future <4>business needs and digital transformation</4>.": "<0>ไม่ใช่</0> ปัจจุบัน xNinja มี <1>xNinja.Business Process Management</1> และ <2>xNinja.Knowledge Management</2> และกำลังพัฒนา <3>AI Master Skills เพิ่มเติม</3>อย่างต่อเนื่อง เพื่อรองรับ<4>ความต้องการทางธุรกิจและการเปลี่ยนผ่านสู่ดิจิทัล</4>ในอนาคต",
+ "<0>xNinja AI Workhub</0> is an <1>enterprise AI platform</1> where the <2>xNinja AI Agent</2> helps organizations accelerate <3>digital transformation</3>. Built on 20+ years of <4>enterprise software experience</4>, xNinja helps businesses <5>shorten implementation time, improve productivity, and reduce costs</5>.": "<0>xNinja AI Workhub</0> คือ<1>แพลตฟอร์ม AI สำหรับองค์กร</1> ที่ <2>xNinja AI Agent</2> ช่วยให้องค์กรเร่ง<3>การเปลี่ยนผ่านสู่ดิจิทัล</3> ด้วย<4>ประสบการณ์ด้านซอฟต์แวร์องค์กร</4>กว่า 20 ปี xNinja ช่วยให้ธุรกิจ<5>ลดระยะเวลาการติดตั้งระบบ เพิ่มผลิตภาพ และลดต้นทุน</5>"
 }

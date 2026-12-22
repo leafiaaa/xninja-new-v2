@@ -12,7 +12,7 @@ Plain HTML, CSS and JavaScript with no build step and no dependencies, ready for
 | `/skills/xninja-business-process-management/` | `skills/xninja-business-process-management/index.html` | `/en/skills/xninja-business-process-management` |
 | `/skills/xninja-knowledge-management/` | `skills/xninja-knowledge-management/index.html` | `/en/skills/xninja-knowledge-management` |
 | `/articles/` | `articles/index.html` | — (blog index: latest article + grid; CSS `pages/blog.css`) |
-| `/articles/approval-workflow-automation/` | `articles/approval-workflow-automation/index.html` | `/en/articles/approval-workflow-automation` |
+| `/articles/approval-workflow-for-growing-businesses/` | `articles/approval-workflow-for-growing-businesses/index.html` | `/en/articles/approval-workflow-for-growing-businesses` |
 | `/articles/maximize-eForm-with-xNinja/` | `articles/maximize-eForm-with-xNinja/index.html` | `/en/articles/maximize-eForm-with-xNinja` |
 | `/articles/maximize-eForm-with-xNinja/how-manufacturers-can-digitize-forms-and-approval-workflows/` | `…/index.html` | same path in Figma |
 | `/articles/restrict-ai-answers-by-user-permissions/` | `articles/restrict-ai-answers-by-user-permissions/index.html` | `/en/articles/restrict-ai-answers-by-user-permissions` |
@@ -29,6 +29,9 @@ The Indonesian pages are generated from the English ones by `tools/i18n/i18n.py`
 
 All links between pages are relative, so the site works under `https://<user>.github.io/xninja-new-v2/` and on a custom domain.
 `404.html` uses `/xninja-new-v2/` paths; change them if the site moves to its own domain.
+
+The Approval Workflow article used to be at `/articles/approval-workflow-automation/`; that address now only redirects to the new one.
+The three other product articles (restrict AI answers, manufacturers, maximize eForm) are still online but no longer listed on `/articles/`.
 
 ## Folder structure
 
@@ -61,8 +64,7 @@ The event-article banners are editable frames on the Figma **Illustrations** pag
 ## Still to add
 
 - **Video links**: BPM and KM demo videos (skill pages + Approval Workflow article). The cover images are in place; add the link and they become clickable.
-- **TikTok link**: "Watch on TikTok — Hundred Plus TH" (end of the Approval Workflow article).
-- **Book a Demo**: currently opens an email to service@hundredplus.com. Swap in a booking form when there is one.
+- **Book a Demo**: the Articles page and all article pages open the hundredplus.com eForm. On the other pages it currently opens an email to service@hundredplus.com. Swap in a booking form when there is one.
 
 ## Run locally
 
