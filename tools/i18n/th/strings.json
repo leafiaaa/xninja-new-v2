@@ -92,7 +92,6 @@
  "See more articles <0/>": "ดูบทความเพิ่มเติม <0/>",
  "ABOUT XNINJA": "เกี่ยวกับ XNINJA",
  "Built by people who’ve digitized enterprises for 20+ years.": "สร้างโดยทีมที่ช่วยองค์กรเปลี่ยนผ่านสู่ดิจิทัลมากว่า 20 ปี",
- "Since 2004, Hundred Plus has helped 800+ organizations accelerate digital transformation with enterprise management software. Our products and cloud services have been ISO/IEC 27001 certified since 2015 — so xNinja is secure, reliable and cost-effective from day one.": "ตั้งแต่ปี 2004 Hundred Plus ได้ช่วยองค์กรกว่า 800 แห่งเร่งการเปลี่ยนผ่านสู่ดิจิทัลด้วยซอฟต์แวร์บริหารจัดการองค์กร ผลิตภัณฑ์และบริการคลาวด์ของเราได้รับการรับรอง ISO/IEC 27001 ตั้งแต่ปี 2015 xNinja จึงปลอดภัย เชื่อถือได้ และคุ้มค่าตั้งแต่วันแรก",
  "Read more <0/>": "อ่านเพิ่มเติม <0/>",
  "<0>800</0>+ customers": "ลูกค้ากว่า <0>800</0>+ ราย",
  "across 7 markets in Asia": "ใน 7 ตลาดทั่วเอเชีย",
@@ -830,5 +829,6 @@
  "Traditional KM software often struggles with knowledge utilization. xNinja helps organizations standardize documentation, create knowledge assets faster, and use AI-powered search and summarization to access information efficiently.": "ซอฟต์แวร์ KM แบบเดิมมักเน้นการจัดเก็บข้อมูล แต่การค้นหาและนำความรู้ไปใช้งานยังทำได้ไม่เต็มประสิทธิภาพ xNinja ช่วยจัดการองค์ความรู้ให้เป็นมาตรฐาน พร้อมใช้ AI ในการค้นหาและสรุปข้อมูล ทำให้เข้าถึงความรู้ได้รวดเร็วและมีประสิทธิภาพยิ่งขึ้น",
  "xNinja.Knowledge Management creates, collects and manages organizational knowledge, with AI search and summaries so employees find answers fast.": "xNinja.Knowledge Management สร้าง รวบรวม และจัดการองค์ความรู้ขององค์กร พร้อม AI สำหรับค้นหาและสรุป เพื่อให้พนักงานหาคำตอบได้รวดเร็ว",
  "Resources": "แหล่งข้อมูล",
- "xNinja is designed to use <0>different LLMs for different specialized Skills</0>, as each LLM has its own strengths. This allows us to select the <1>most suitable model for each specific task</1>, delivering <2>better performance and results</2>.": "xNinja ได้รับการออกแบบให้<0>ใช้ LLM ที่แตกต่างกันสำหรับ Skills เฉพาะทางแต่ละด้าน</0> เนื่องจาก LLM แต่ละตัวมีจุดแข็งต่างกัน เราจึงเลือก<1>โมเดลที่เหมาะสมที่สุดสำหรับแต่ละงาน</1>ได้ เพื่อ<2>ประสิทธิภาพและผลลัพธ์ที่ดียิ่งขึ้น</2>"
+ "xNinja is designed to use <0>different LLMs for different specialized Skills</0>, as each LLM has its own strengths. This allows us to select the <1>most suitable model for each specific task</1>, delivering <2>better performance and results</2>.": "xNinja ได้รับการออกแบบให้<0>ใช้ LLM ที่แตกต่างกันสำหรับ Skills เฉพาะทางแต่ละด้าน</0> เนื่องจาก LLM แต่ละตัวมีจุดแข็งต่างกัน เราจึงเลือก<1>โมเดลที่เหมาะสมที่สุดสำหรับแต่ละงาน</1>ได้ เพื่อ<2>ประสิทธิภาพและผลลัพธ์ที่ดียิ่งขึ้น</2>",
+ "Since 2004, Hundred Plus has helped several organizations in accelerating digital transformation through enterprise management software. Backed by ISO/IEC 27001-certified products and cloud services since 2015, we deliver secure, reliable, and cost-effective.": "ตั้งแต่ปี 2004 Hundred Plus ได้ช่วยองค์กรหลายแห่งเร่งการเปลี่ยนผ่านสู่ดิจิทัลด้วยซอฟต์แวร์บริหารจัดการองค์กร ด้วยผลิตภัณฑ์และบริการคลาวด์ที่ได้รับการรับรอง ISO/IEC 27001 ตั้งแต่ปี 2015 เราจึงส่งมอบบริการที่ปลอดภัย เชื่อถือได้ และคุ้มค่า"
 }

@@ -92,7 +92,6 @@
  "See more articles <0/>": "查看更多文章 <0/>",
  "ABOUT XNINJA": "關於 XNINJA",
  "Built by people who’ve digitized enterprises for 20+ years.": "由深耕企業數位化 20 年以上的團隊打造。",
- "Since 2004, Hundred Plus has helped 800+ organizations accelerate digital transformation with enterprise management software. Our products and cloud services have been ISO/IEC 27001 certified since 2015 — so xNinja is secure, reliable and cost-effective from day one.": "自 2004 年以來，Hundred Plus 已協助超過 800 家組織透過企業管理軟體加速數位轉型。我們的產品與雲端服務自 2015 年起取得 ISO/IEC 27001 認證，讓 xNinja 從第一天起就安全、可靠且具成本效益。",
  "Read more <0/>": "了解更多 <0/>",
  "<0>800</0>+ customers": "<0>800</0>+ 家客戶",
  "across 7 markets in Asia": "遍及亞洲 7 個市場",
@@ -830,5 +829,6 @@
  "Traditional KM software often struggles with knowledge utilization. xNinja helps organizations standardize documentation, create knowledge assets faster, and use AI-powered search and summarization to access information efficiently.": "傳統管理方式通常是透過資料夾結構存放實體檔案，經常面臨查找困難、使用率低的挑戰。xNinja 協助企業生成與彙整知識文件，並透過 AI 驅動的智能搜尋與摘要功能，讓員工更有效率地取得所需資訊。",
  "xNinja.Knowledge Management creates, collects and manages organizational knowledge, with AI search and summaries so employees find answers fast.": "xNinja.知識管理協助建立、彙整與管理組織知識，結合 AI 搜尋與摘要，讓員工快速找到答案。",
  "Resources": "資源",
- "xNinja is designed to use <0>different LLMs for different specialized Skills</0>, as each LLM has its own strengths. This allows us to select the <1>most suitable model for each specific task</1>, delivering <2>better performance and results</2>.": "xNinja 針對不同的專業技能<0>採用不同的大型語言模型（LLM）</0>，因為每個 LLM 各有所長。這讓我們能為每項任務<1>選用最合適的模型</1>，帶來<2>更佳的效能與成果</2>。"
+ "xNinja is designed to use <0>different LLMs for different specialized Skills</0>, as each LLM has its own strengths. This allows us to select the <1>most suitable model for each specific task</1>, delivering <2>better performance and results</2>.": "xNinja 針對不同的專業技能<0>採用不同的大型語言模型（LLM）</0>，因為每個 LLM 各有所長。這讓我們能為每項任務<1>選用最合適的模型</1>，帶來<2>更佳的效能與成果</2>。",
+ "Since 2004, Hundred Plus has helped several organizations in accelerating digital transformation through enterprise management software. Backed by ISO/IEC 27001-certified products and cloud services since 2015, we deliver secure, reliable, and cost-effective.": "自 2004 年以來，Hundred Plus 透過企業管理軟體，協助多家組織加速數位轉型。我們的產品與雲端服務自 2015 年起即取得 ISO/IEC 27001 認證，為您帶來安全、可靠且具成本效益的服務。"
 }
