@@ -135,7 +135,11 @@ main { display: flex; flex-direction: column; gap: var(--section-gap); }
   .dropdown__menu .mega__item { padding: 10px 4px; }
   .mega__title { white-space: normal; flex-wrap: wrap; }
   .lang { width: auto; justify-content: flex-start; }
-  .footer__col { width: 50%; }
+  /* phones: each skill name stays on one line */
+  .footer__main { column-gap: 14px; }
+  .footer__col { width: auto; min-width: calc(50% - 7px); white-space: nowrap; }
+  .footer__col--company { flex: 1; min-width: 0; }
+  .footer__bar { padding-inline: var(--gutter); }
   /* Book a Demo: just shimmering text like the homepage slogan (no outline) */
   .btn--nav {
     width: auto; height: auto; padding: 0; border: 0; border-radius: 0; justify-content: flex-start; font-weight: 600;
@@ -166,3 +170,8 @@ main { display: flex; flex-direction: column; gap: var(--section-gap); }
   .nav__link, .dropdown__btn img, .site-header { transition: none; }
   .btn--nav { animation: none; }
 }
+
+/* phone footer: address on two lines, skill names on one */
+@media (max-width: 520px) { .footer__divider ~ p { font-size: 11px; line-height: 1.5; text-wrap: balance; } }
+@media (max-width: 374px) { .footer__col { font-size: 13px; } }
+@media (max-width: 340px) { .footer__col { font-size: 11.5px; } }

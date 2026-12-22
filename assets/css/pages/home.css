@@ -148,6 +148,7 @@
 .skill--soon .skill__art { opacity: .45; }
 .skill__icon { position: absolute; left: 24px; top: 24px; width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center; }
 .skill__icon img { width: auto; height: 26px; }
+.skill__icon--km img { height: 22px; } /* solid shape: looks bigger than the others at the same height */
 .skill__icon--bpm { background: linear-gradient(to bottom, #355caa, #4c74b9); }
 .skill__icon--km { background: linear-gradient(to bottom, #589d43, #6bbc45); }
 .skill__icon--iso { background: linear-gradient(to bottom, #59b5b7, #46c2c3); }
