@@ -114,14 +114,14 @@
 .skills { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 43px 0; }
 .skills .section-head { padding: 0 var(--gutter); width: min(948px, 100%); }
 .skills__scroller {
-  width: 100%; max-width: var(--max); height: 409px; display: flex; align-items: center;
+  width: 100%; max-width: var(--max); height: 451px; display: flex; align-items: center;
   overflow-x: auto; overflow-y: hidden; padding: 0 40px; scroll-snap-type: x proximity;
   scrollbar-width: none; overscroll-behavior-x: contain;
 }
 .skills__scroller::-webkit-scrollbar { display: none; }
 .skills__row { display: flex; gap: 28px; padding-right: 40px; }
 .skill {
-  position: relative; flex: none; width: 453px; height: 384px; overflow: hidden;
+  position: relative; flex: none; width: 453px; height: 426px; overflow: hidden;
   scroll-snap-align: start; scroll-margin-left: 40px;
   border: 2px solid #fff; border-radius: 30px;
   background: linear-gradient(to bottom, #d1e6ff 23.083%, #e4ecf9 61.541%, #eff5ff);
@@ -135,7 +135,7 @@
   opacity: 0; transform: translateY(6px); transition: opacity .25s ease, transform .25s ease;
 }
 .skill:hover .skill__more, .skill__link:focus-visible ~ .skill__more { opacity: 1; transform: none; }
-/* artwork, description and keywords slide up to make room for "Learn more" */
+/* artwork, name, description and keywords slide up to make room for "Learn more" */
 .skill__art { transition: transform .3s ease; }
 .skill:has(.skill__link):hover .skill__art,
 .skill__link:focus-visible ~ .skill__art { transform: translateY(-14px); }
@@ -143,16 +143,15 @@
   .skill__more { opacity: 1; transform: none; }
   .skill:has(.skill__link) .skill__art { transform: translateY(-14px); }
 }
-.skill .tag-soon { position: absolute; right: 22px; top: 22px; z-index: 4; }
+.skill .tag-soon { position: absolute; right: 22px; top: 37px; z-index: 4; }
 /* not available yet: greyed out, the "Coming soon" tag keeps its colour */
 .skill--soon { background: linear-gradient(to bottom, #e6e9ee 23%, #eef0f3 62%, #f5f6f8); box-shadow: 3px 5px 4.1px 0 #e1e5ea; }
 .skill--soon > :not(.tag-soon) { filter: grayscale(1); opacity: .5; }
-.skill__icon { position: absolute; top: 14px; width: 56px; height: 50px; border-radius: 13px; display: flex; align-items: center; justify-content: center; }
+.skill__icon { position: absolute; top: 13px; width: 88px; height: 74px; border-radius: 19px; display: flex; align-items: center; justify-content: center; }
 .skill__icon--bpm { left: 15px; background: linear-gradient(to bottom, #355caa, #4c74b9); }
 .skill__icon--km { left: 15px; background: linear-gradient(to bottom, #589d43, #6bbc45); }
 .skill__icon--iso { left: 18px; background: linear-gradient(to bottom, #59b5b7, #46c2c3); }
-.skill__icon img { width: auto; height: 26px; }
-.skill__art { position: absolute; top: 88px; height: 150px; }
+.skill__art { position: absolute; top: 106px; height: 150px; }
 .skill__title { position: absolute; left: 25px; top: 331px; width: 420px; font-weight: 600; font-size: 20px; }
 .skill__desc { position: absolute; left: 25px; top: 361px; width: 403px; font-size: 16px; }
 
@@ -381,7 +380,7 @@
   .hero__sub { font-size: 17px; }
   .eyebrow { font-size: 15px; }
   .br-lg { display: none; }
-  .skills__scroller { padding: 0 20px; height: 409px; }
+  .skills__scroller { padding: 0 20px; height: 451px; }
   .skill { scroll-margin-left: 20px; }
   .challenge { width: min(387px, 100%); min-height: 0; }
   .challenge--soon { min-height: 200px; }
@@ -405,7 +404,7 @@
   .arch { padding: 48px 20px; }
   .cta-faq { padding: 0 16px; gap: 72px; }
   .cta { width: 100%; }
-  .skills__scroller { height: 303px; }
+  .skills__scroller { height: 334px; }
   .skills__row { gap: 16px; }
   .skill { zoom: .74; }
 }
@@ -431,29 +430,29 @@ html:lang(th) .fcard--forms .fcard__bg { height: 276px; }
 html:lang(th) .fcard--analyze { height: 214px; }
 html:lang(th) .fcard--analyze .fcard__bg { height: 204px; }
 /* ---------- Skill cards ----------
-   Name sits beside the icon. Description, keywords and "Learn more" share one column,
+   Name, description, keywords and "Learn more" share one column under the artwork,
    so "Learn more" is always the same distance below the keywords. */
-.skill { display: flex; flex-direction: column; align-items: flex-start; padding: 256px 0 0 25px; }
-.skill .skill__title { left: 82px; top: 14px; width: 360px; font-size: 18px; white-space: nowrap; min-height: 50px; display: flow-root; align-content: center; line-height: 1.25; }
+.skill { display: flex; flex-direction: column; align-items: flex-start; padding: 270px 0 0 25px; }
+.skill .skill__title { position: static; order: 1; width: 420px; margin-bottom: 4px; font-size: 20px; line-height: 28px; white-space: nowrap; transition: transform .3s ease; }
 .skill__title--bpm { color: #0156d7; }
 .skill__title--km { color: #4a922a; }
-.skill__foot { order: 1; width: 403px; transition: transform .3s ease; }
+.skill__foot { order: 2; width: 403px; transition: transform .3s ease; }
 .skill .skill__desc { position: static; width: auto; min-height: 2lh; font-weight: 500; }
 .skill__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .skill__tags li { padding: 4px 12px; border-radius: 100px; background: #fff; border: 1px solid #b9d5fb; color: #0b4db8; font-weight: 600; font-size: 13px; line-height: 1.4; white-space: nowrap; }
 .skill__title--km ~ .skill__foot .skill__tags li { border-color: #bfdfb0; color: #35701b; }
-.skill .skill__more { order: 2; position: relative; left: auto; bottom: auto; margin-top: 18px; }
-.skill:has(.skill__link):hover :is(.skill__foot, .skill__more),
-.skill__link:focus-visible ~ :is(.skill__foot, .skill__more) { transform: translateY(-20px); }
+.skill .skill__more { order: 3; position: relative; left: auto; bottom: auto; margin-top: 18px; }
+.skill:has(.skill__link):hover :is(.skill__title, .skill__foot, .skill__more),
+.skill__link:focus-visible ~ :is(.skill__title, .skill__foot, .skill__more) { transform: translateY(-20px); }
 @media (hover: none) {
-  .skill:has(.skill__link) :is(.skill__foot, .skill__more) { transform: translateY(-20px); }
+  .skill:has(.skill__link) :is(.skill__title, .skill__foot, .skill__more) { transform: translateY(-20px); }
 }
 /* Thai and Indonesian run a line longer */
-html:lang(th) .skill { height: 414px; }
-html:lang(th) .skills__scroller { height: 439px; }
-html:lang(id) .skill { height: 404px; }
-html:lang(id) .skills__scroller { height: 429px; }
+html:lang(th) .skill { height: 464px; }
+html:lang(th) .skills__scroller { height: 489px; }
+html:lang(id) .skill { height: 456px; }
+html:lang(id) .skills__scroller { height: 481px; }
 @media (max-width: 520px) {
-  html:lang(th) .skills__scroller { height: 325px; }   /* cards are zoomed to .74 on phones */
-  html:lang(id) .skills__scroller { height: 318px; }
+  html:lang(th) .skills__scroller { height: 362px; }   /* cards are zoomed to .74 on phones */
+  html:lang(id) .skills__scroller { height: 356px; }
 }
