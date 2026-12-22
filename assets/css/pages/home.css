@@ -239,6 +239,7 @@
 .challenge--soon { --c: #8c9bb3; justify-content: center; gap: 22px; background: linear-gradient(to bottom, #f4f6f9, #e3e8ef); color: #44536b; }
 .challenge__icon { width: 84px; height: 84px; border-radius: 50%; border: 2px solid #fff; background: linear-gradient(135deg, #fcfeff, #e8f5fa); display: flex; align-items: center; justify-content: center; }
 .challenge__icon::before { content: ""; width: 44px; height: 40px; background: var(--icon) center / contain no-repeat; }
+.challenge--km .challenge__icon::before { width: 35px; height: 33px; }   /* the book is a fuller shape: drawn smaller so both icons look the same size */
 .challenge--bpm { --ic: #2f63b8; }
 .challenge--km { --ic: #4a922a; }
 .challenge__skill { margin-top: 12px; font-weight: 600; font-size: 16px; color: var(--ic); }
