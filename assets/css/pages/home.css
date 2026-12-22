@@ -392,6 +392,9 @@
   .challenge--soon { min-height: 200px; }
   .post { width: min(372px, 100%); height: auto; min-height: 480px; }
   .post__thumb { width: 100%; height: auto; aspect-ratio: 2448 / 924; }
+  .post__meta { gap: 12px; }
+  .post__meta .pill { flex: none; width: 88px; }
+  .post__meta time { white-space: nowrap; }  /* date stays on one line */
   .about__title { font-size: 28px; }
   .cta { padding: 36px 24px; }
   .cta__title { font-size: 32px; }
@@ -464,3 +467,6 @@ html:lang(id) .skill__tags li { padding-inline: 10px; }
 @media (max-width: 520px) {
   html:lang(th) .skills__scroller { height: 360px; }   /* cards are zoomed to .74 on phones */
 }
+
+/* very narrow phones: smaller news date so it stays inside the card */
+@media (max-width: 350px) { .post__meta { gap: 8px; font-size: 13px; } .post__meta .pill { width: 62px; height: 28px; } }
