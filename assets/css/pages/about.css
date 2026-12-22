@@ -37,7 +37,12 @@
 .story__text strong { font-weight: 700; color: var(--navy-3); }
 .story__text a { color: var(--blue-600); text-decoration: underline; text-underline-offset: 3px; }
 /* four steps down the path: cards alternate left / right */
-.journey__title { padding: 24px var(--gutter) 30px; text-align: center; font-weight: 600; font-size: 36px; color: var(--navy); }
+/* Space above the heading (from the vision card) : below it (to the first step) = 2 : 1, about 140px : 70px.
+   The text and vision card differ in height per language, so each one gets its own padding. */
+.journey__title { padding: 55px var(--gutter) 68px; text-align: center; font-weight: 600; font-size: 36px; color: var(--navy); }
+html[lang|="zh"] .journey__title { padding-top: 64px; padding-bottom: 63px; }
+html:lang(th) .journey__title { padding-top: 102px; padding-bottom: 65px; }
+html:lang(id) .journey__title { padding-top: 56px; }
 .journey__step--1 { left: 628px; top: 70px; }
 .journey__step--2 { left: 640px; top: 350px; }
 .journey__step--3 { left: 607px; top: 630px; }
@@ -67,7 +72,8 @@
   .vision { height: auto; flex-direction: column-reverse; padding: 32px var(--gutter) 0; }
   .vision__text { width: min(479px, 100%); padding-top: 0; }
   .vision__art { width: min(470px, 100%); }
-  .journey__inner { height: auto; padding: 64px var(--gutter); display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .journey__title, html[lang] .journey__title { padding-top: 78px; padding-bottom: 28px; }   /* 120px : 60px */
+  .journey__inner { height: auto; padding: 30px var(--gutter) 64px; display: flex; flex-direction: column; align-items: center; gap: 28px; }
   .journey__path { display: none; }
   .journey__step, .story { position: static; }
   .story { width: min(560px, 100%); }
@@ -77,6 +83,7 @@
   .story { padding: 28px 22px; }
   .story__text { font-size: 17px; }
   .journey__title { font-size: 28px; }
+  html[lang] .journey__title { padding-top: 86px; }
 }
 
 /* ---------- Bahasa Indonesia: spacing tuned in Figma (/id/about-us) ---------- */
