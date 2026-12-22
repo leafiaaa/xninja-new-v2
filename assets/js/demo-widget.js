@@ -1,6 +1,7 @@
 /* Floating "Book a Demo" launcher (homepages and skill pages).
-   It appears once the visitor scrolls past the hero. Pressing it opens a panel with the
-   real 3-step form (apply/?embed=1), loaded the first time the panel opens.
+   It appears once the visitor scrolls past the hero. Pressing it opens the booking form.
+   data-form with a full address (the hundredplus.com EcoForm) opens in a new tab; a page of
+   this site (e.g. "apply/") opens in a panel, loaded the first time the panel opens.
    Texts and the form address come from the <script> tag's data-* attributes. */
 (function () {
   "use strict";
@@ -85,6 +86,13 @@
   callout.querySelector(".demo-callout__text").addEventListener("click", function () { hideCallout(); open(); });
   callout.querySelector(".demo-callout__x").addEventListener("click", hideCallout);
 
+  var external = /^https?:/i.test(cfg.form);
+  if (external) {
+    fab.removeAttribute("aria-expanded");
+    fab.removeAttribute("aria-controls");
+    panel.remove();
+  }
+
   var body = panel.querySelector(".demo-panel__body");
   var frame = null;
   var isOpen = false;
@@ -101,6 +109,7 @@
 
   function open() {
     hideCallout();
+    if (external) { window.open(cfg.form, "_blank", "noopener"); return; }
     load();
     isOpen = true;
     panel.classList.add("is-open");

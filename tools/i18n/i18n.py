@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 PAGES = [
-    "index.html", "about-us/index.html", "apply/index.html",
+    "index.html", "about-us/index.html",
     "skills/xninja-business-process-management/index.html", "skills/xninja-knowledge-management/index.html",
     "articles/index.html", "articles/approval-workflow-for-growing-businesses/index.html",
     "articles/maximize-eForm-with-xNinja/index.html",

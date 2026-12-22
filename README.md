@@ -20,7 +20,7 @@ Plain HTML, CSS and JavaScript with no build step and no dependencies, ready for
 | `/articles/visits-to-forth-corporation/` | `articles/visits-to-forth-corporation/index.html` | `/en/articles/visits-to-forth-corporation` (English only; banner source in `tools/banners/`) |
 | `/articles/visit-with-altotech-global/` | `articles/visit-with-altotech-global/index.html` | `/en/articles/visit-with-altotech-global` (English only; banner source in `tools/banners/`) |
 | `/articles/xninja-at-smart-city-expo/` | `articles/xninja-at-smart-city-expo/index.html` | `/en/articles/xninja-at-smart-city-expo` (English only; banner source in `tools/banners/`) |
-| `/apply/` | `apply/index.html` | `/en/apply` (3-step Book a demo form; `assets/js/apply.js`) |
+| `/apply/` | `apply/index.html` | — (redirects to the booking EcoForm, hundredplus.com/ecoform/jsQZ) |
 | any missing page | `404.html` | — |
 
 Every page also exists in Traditional Chinese (`/tw/`), Thai (`/th/`) and Bahasa Indonesia (`/id/`).
@@ -64,7 +64,6 @@ The event-article banners are editable frames on the Figma **Illustrations** pag
 ## Still to add
 
 - **Video links**: BPM and KM demo videos (skill pages + Approval Workflow article). The cover images are in place; add the link and they become clickable.
-- **Book a Demo**: the Articles page and all article pages open the hundredplus.com eForm. On the other pages it currently opens an email to service@hundredplus.com. Swap in a booking form when there is one.
 
 ## Run locally
 

@@ -116,7 +116,7 @@
 
   /* ---------- About page: the story turns from grey to full colour as it scrolls into view ---------- */
   var path = document.querySelector(".journey__path");
-  var litEls = $$(".journey__step, .story, .journey__stat");
+  var litEls = $$(".journey__step, .story");
   if (litEls.length && !reduceMotion) {
     var litPath = null;
     if (path) {
